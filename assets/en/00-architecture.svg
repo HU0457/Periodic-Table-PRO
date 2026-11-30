@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 500" width="1280" height="500">
+<rect width="1280" height="500" rx="22" fill="#0b1120"/>
+<text x="640" y="48" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#f8fafc" text-anchor="middle">Periodic Table PRO v1.0.0 — Single-File Zero-Dependency Architecture</text>
+<text x="640" y="78" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#94a3b8" text-anchor="middle">Pure self-contained HTML5 · Zero backend &amp; zero build step · Desktop &amp; Mobile responsive</text>
+<rect x="36" y="108" width="280" height="348" rx="18" fill="#162033" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="50" y="122" width="252" height="38" rx="11" fill="#1e3a8a"/>
+<text x="176.0" y="146" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="700" fill="#f8fafc" text-anchor="middle">1. Embedded Data Layer</text>
+<text x="54" y="188" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• 118 Elements (ZH/ZH-TW/EN)</text>
+<text x="54" y="219" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• 3,281 Isotopes (Decay/Half-life)</text>
+<text x="54" y="250" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• 938 Chem &amp; Ionic Equations</text>
+<text x="54" y="281" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• 242 Chemistry Glossary Terms</text>
+<text x="54" y="312" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• 15 Scientific Reference Tables</text>
+<text x="54" y="343" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• Visible Atomic Emission Lines</text>
+<text x="54" y="374" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• 42 Qualitative Ion Tests</text>
+<rect x="50" y="412" width="252" height="30" rx="10" fill="#0f172a"/>
+<text x="176.0" y="431" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#3b82f6" text-anchor="middle">100% Offline JSON</text>
+<line x1="320" y1="282" x2="339" y2="282" stroke="#60a5fa" stroke-width="2.5"/>
+<polygon points="339,276 347,282 339,288" fill="#60a5fa"/>
+<rect x="345" y="108" width="280" height="348" rx="18" fill="#162033" stroke="#10b981" stroke-width="1.5"/>
+<rect x="359" y="122" width="252" height="38" rx="11" fill="#065f46"/>
+<text x="485.0" y="146" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="700" fill="#f8fafc" text-anchor="middle">2. Chemistry &amp; Physics Engine</text>
+<text x="363" y="188" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• Nested Formula &amp; Hydrate Parser</text>
+<text x="363" y="219" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• Exact Titration pH &amp; dpH/dV</text>
+<text x="363" y="250" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• Ideal Gas Law (PV = nRT)</text>
+<text x="363" y="281" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• Radioactive Half-Life Solver</text>
+<text x="363" y="312" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• 226-Reaction Stoichiometry</text>
+<text x="363" y="343" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• Photon Energy (E = hc/λ)</text>
+<text x="363" y="374" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• 0–6000K Live Phase Solver</text>
+<rect x="359" y="412" width="252" height="30" rx="10" fill="#0f172a"/>
+<text x="485.0" y="431" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#10b981" text-anchor="middle">Pure Vanilla ES2020</text>
+<line x1="629" y1="282" x2="648" y2="282" stroke="#60a5fa" stroke-width="2.5"/>
+<polygon points="648,276 656,282 648,288" fill="#60a5fa"/>
+<rect x="654" y="108" width="280" height="348" rx="18" fill="#162033" stroke="#8b5cf6" stroke-width="1.5"/>
+<rect x="668" y="122" width="252" height="38" rx="11" fill="#4c1d95"/>
+<text x="794.0" y="146" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="700" fill="#f8fafc" text-anchor="middle">3. Material Design 3 UI Layer</text>
+<text x="672" y="188" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• Expressive linear() Springs</text>
+<text x="672" y="219" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• WAAPI FLIP Layout Transitions</text>
+<text x="672" y="250" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• Adaptive Light &amp; Dark Themes</text>
+<text x="672" y="281" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• 5-Level Global Text Scaling</text>
+<text x="672" y="312" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• getScreenCTM() Touch + Mouse</text>
+<text x="672" y="343" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• 17 Distinct Reaction Tag Colors</text>
+<text x="672" y="374" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• 390px Mobile Zero-Overflow</text>
+<rect x="668" y="412" width="252" height="30" rx="10" fill="#0f172a"/>
+<text x="794.0" y="431" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#8b5cf6" text-anchor="middle">Responsive 390px – 4K</text>
+<line x1="938" y1="282" x2="957" y2="282" stroke="#60a5fa" stroke-width="2.5"/>
+<polygon points="957,276 965,282 957,288" fill="#60a5fa"/>
+<rect x="963" y="108" width="280" height="348" rx="18" fill="#162033" stroke="#f59e0b" stroke-width="1.5"/>
+<rect x="977" y="122" width="252" height="38" rx="11" fill="#78350f"/>
+<text x="1103.0" y="146" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="700" fill="#f8fafc" text-anchor="middle">4. Export &amp; Persistence</text>
+<text x="981" y="188" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• 2× HiDPI Element PNG Export</text>
+<text x="981" y="219" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• Auto-Appends Personal Notes</text>
+<text x="981" y="250" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• Safe localStorage Persistence</text>
+<text x="981" y="281" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• Remembers Lang/Theme/Inputs</text>
+<text x="981" y="312" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• Zero Telemetry · Local First</text>
+<text x="981" y="343" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• GitHub Pages Ready</text>
+<text x="981" y="374" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• Single index.html Drop-In</text>
+<rect x="977" y="412" width="252" height="30" rx="10" fill="#0f172a"/>
+<text x="1103.0" y="431" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#f59e0b" text-anchor="middle">Zero-Build Deployment</text>
+</svg>

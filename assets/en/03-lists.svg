@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 680" width="1280" height="680">
+<rect width="1280" height="680" rx="22" fill="#0b1120"/>
+<g>
+  <rect x="24" y="20" width="1232" height="58" rx="29" fill="#162033" stroke="#283548" stroke-width="1.2"/>
+  <g>
+  <rect x="40.0" y="31.0" width="36" height="36" rx="8.6" fill="#1d3a70" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="1.5"/>
+  <g transform="translate(58,49)">
+    <ellipse rx="5.0" ry="12.2" fill="none" stroke="#60a5fa" stroke-width="1.6"/>
+    <ellipse rx="5.0" ry="12.2" fill="none" stroke="#a78bfa" stroke-width="1.6" transform="rotate(60)"/>
+    <ellipse rx="5.0" ry="12.2" fill="none" stroke="#38bdf8" stroke-width="1.6" transform="rotate(-60)"/>
+    <circle r="3.1" fill="#fbbf24"/>
+    <circle cx="8.6" cy="-6.5" r="1.6" fill="#0f2347" stroke="#7dd3fc" stroke-width="1.28"/>
+    <circle cx="-10.8" cy="-2.5" r="1.6" fill="#0f2347" stroke="#c4b5fd" stroke-width="1.28"/>
+    <circle cx="-3.2" cy="10.1" r="1.6" fill="#0f2347" stroke="#93c5fd" stroke-width="1.28"/>
+  </g>
+</g>
+  <text x="86" y="46" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="800" fill="#f8fafc" text-anchor="start">Periodic Table</text>
+  <rect x="208" y="32" width="44" height="20" rx="10" fill="#3b2f16" stroke="#d97706"/>
+  <text x="230" y="46" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="10.5" font-weight="700" fill="#fbbf24" text-anchor="middle">PRO</text>
+  <text x="86" y="65" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#94a3b8" text-anchor="start">v1.0.0</text>
+  <rect x="412.0" y="30" width="456" height="38" rx="19" fill="#0f172a" stroke="#1e293b"/><text x="458.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">Table</text><text x="536.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">Search</text><rect x="576.0" y="34" width="68" height="30" rx="15" fill="#2563eb"/><text x="610.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">Lists</text><text x="696.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">Ref Tables</text><text x="804.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">Calculators</text>
+  <circle cx="1184" cy="49" r="17" fill="#1e293b" stroke="#334155"/>
+  <circle cx="1184" cy="49" r="7.2" fill="#fbbf24"/>
+  <circle cx="1187.5" cy="46.8" r="6" fill="#1e293b"/>
+  <circle cx="1226" cy="49" r="17" fill="#1e293b" stroke="#334155"/>
+  <line x1="1230.5" y1="49.0" x2="1234.2" y2="49.0" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/><line x1="1229.2" y1="52.2" x2="1231.8" y2="54.8" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/><line x1="1226.0" y1="53.5" x2="1226.0" y2="57.2" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/><line x1="1222.8" y1="52.2" x2="1220.2" y2="54.8" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/><line x1="1221.5" y1="49.0" x2="1217.8" y2="49.0" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/><line x1="1222.8" y1="45.8" x2="1220.2" y2="43.2" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/><line x1="1226.0" y1="44.5" x2="1226.0" y2="40.8" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/><line x1="1229.2" y1="45.8" x2="1231.8" y2="43.2" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="1226" cy="49" r="5" fill="#1e293b" stroke="#cbd5e1" stroke-width="1.8"/>
+  <circle cx="1226" cy="49" r="1.8" fill="#cbd5e1"/>
+</g>
+<rect x="24" y="96" width="716" height="560" rx="22" fill="#162033" stroke="#283548" stroke-width="1.2"/>
+<text x="48" y="134" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="800" fill="#f8fafc" text-anchor="start">Isotope Library (3,281 Nuclides)</text>
+<rect x="460" y="110" width="258" height="36" rx="18" fill="#0f172a" stroke="#334155"/>
+<circle cx="478" cy="127" r="5" fill="none" stroke="#64748b" stroke-width="1.6"/><line x1="481.6" y1="130.6" x2="485.8" y2="134.8" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+<text x="494" y="132" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start">Search nuclide (U-235, C-14)...</text>
+<rect x="44" y="162" width="676" height="38" rx="10" fill="#0f172a"/>
+<text x="64" y="185" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="700" fill="#93c5fd" text-anchor="start">Nuclide</text>
+<text x="155" y="185" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="700" fill="#93c5fd" text-anchor="start">Z / N</text>
+<text x="265" y="185" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="700" fill="#93c5fd" text-anchor="start">Atomic Mass</text>
+<text x="400" y="185" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="700" fill="#93c5fd" text-anchor="start">Abundance</text>
+<text x="520" y="185" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="700" fill="#93c5fd" text-anchor="start">Half-Life / Decay</text>
+<rect x="44" y="210" width="676" height="36" rx="9" fill="#0f172a"/>
+<text x="64" y="232" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" fill="#f8fafc" text-anchor="start"><tspan font-size="9.4" dy="-3.9">1</tspan><tspan dy="3.9">&#8203;</tspan>H</text>
+<text x="155" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">1 / 0</text>
+<text x="265" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#e2e8f0" text-anchor="start">1.007825 u</text>
+<text x="400" y="232" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">99.9885%</text>
+<text x="520" y="232" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#10b981" text-anchor="start">Stable</text>
+<rect x="44" y="252" width="676" height="36" rx="9" fill="#131d31"/>
+<text x="64" y="274" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" fill="#f8fafc" text-anchor="start"><tspan font-size="9.4" dy="-3.9">2</tspan><tspan dy="3.9">&#8203;</tspan>H (D)</text>
+<text x="155" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">1 / 1</text>
+<text x="265" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#e2e8f0" text-anchor="start">2.014102 u</text>
+<text x="400" y="274" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">0.0115%</text>
+<text x="520" y="274" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#10b981" text-anchor="start">Stable</text>
+<rect x="44" y="294" width="676" height="36" rx="9" fill="#0f172a"/>
+<text x="64" y="316" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" fill="#f8fafc" text-anchor="start"><tspan font-size="9.4" dy="-3.9">3</tspan><tspan dy="3.9">&#8203;</tspan>H (T)</text>
+<text x="155" y="316" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">1 / 2</text>
+<text x="265" y="316" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#e2e8f0" text-anchor="start">3.016049 u</text>
+<text x="400" y="316" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Trace</text>
+<text x="520" y="316" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#f59e0b" text-anchor="start">12.32 y · β<tspan font-size="8.3" dy="-3.4">−</tspan><tspan dy="3.4">&#8203;</tspan></text>
+<rect x="44" y="336" width="676" height="36" rx="9" fill="#131d31"/>
+<text x="64" y="358" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" fill="#f8fafc" text-anchor="start"><tspan font-size="9.4" dy="-3.9">12</tspan><tspan dy="3.9">&#8203;</tspan>C</text>
+<text x="155" y="358" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">6 / 6</text>
+<text x="265" y="358" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#e2e8f0" text-anchor="start">12.000000 u</text>
+<text x="400" y="358" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">98.93%</text>
+<text x="520" y="358" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#10b981" text-anchor="start">Stable</text>
+<rect x="44" y="378" width="676" height="36" rx="9" fill="#0f172a"/>
+<text x="64" y="400" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" fill="#f8fafc" text-anchor="start"><tspan font-size="9.4" dy="-3.9">14</tspan><tspan dy="3.9">&#8203;</tspan>C</text>
+<text x="155" y="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">6 / 8</text>
+<text x="265" y="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#e2e8f0" text-anchor="start">14.003242 u</text>
+<text x="400" y="400" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Trace</text>
+<text x="520" y="400" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#f59e0b" text-anchor="start">5,730 y · β<tspan font-size="8.3" dy="-3.4">−</tspan><tspan dy="3.4">&#8203;</tspan></text>
+<rect x="44" y="420" width="676" height="36" rx="9" fill="#131d31"/>
+<text x="64" y="442" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" fill="#f8fafc" text-anchor="start"><tspan font-size="9.4" dy="-3.9">56</tspan><tspan dy="3.9">&#8203;</tspan>Fe</text>
+<text x="155" y="442" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">26 / 30</text>
+<text x="265" y="442" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#e2e8f0" text-anchor="start">55.934937 u</text>
+<text x="400" y="442" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">91.754%</text>
+<text x="520" y="442" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#10b981" text-anchor="start">Stable</text>
+<rect x="44" y="462" width="676" height="36" rx="9" fill="#0f172a"/>
+<text x="64" y="484" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" fill="#f8fafc" text-anchor="start"><tspan font-size="9.4" dy="-3.9">60</tspan><tspan dy="3.9">&#8203;</tspan>Co</text>
+<text x="155" y="484" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">27 / 33</text>
+<text x="265" y="484" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#e2e8f0" text-anchor="start">59.933817 u</text>
+<text x="400" y="484" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Synth.</text>
+<text x="520" y="484" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#ef4444" text-anchor="start">5.271 y · β<tspan font-size="8.3" dy="-3.4">−</tspan><tspan dy="3.4">&#8203;</tspan>, γ</text>
+<rect x="44" y="504" width="676" height="36" rx="9" fill="#131d31"/>
+<text x="64" y="526" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" fill="#f8fafc" text-anchor="start"><tspan font-size="9.4" dy="-3.9">226</tspan><tspan dy="3.9">&#8203;</tspan>Ra</text>
+<text x="155" y="526" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">88 / 138</text>
+<text x="265" y="526" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#e2e8f0" text-anchor="start">226.025410 u</text>
+<text x="400" y="526" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Trace</text>
+<text x="520" y="526" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#ef4444" text-anchor="start">1,600 y · α</text>
+<rect x="44" y="546" width="676" height="36" rx="9" fill="#0f172a"/>
+<text x="64" y="568" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" fill="#f8fafc" text-anchor="start"><tspan font-size="9.4" dy="-3.9">235</tspan><tspan dy="3.9">&#8203;</tspan>U</text>
+<text x="155" y="568" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">92 / 143</text>
+<text x="265" y="568" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#e2e8f0" text-anchor="start">235.043930 u</text>
+<text x="400" y="568" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">0.7204%</text>
+<text x="520" y="568" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#ef4444" text-anchor="start">7.04×10<tspan font-size="8.3" dy="-3.4">8</tspan><tspan dy="3.4">&#8203;</tspan> y · α</text>
+<rect x="44" y="588" width="676" height="36" rx="9" fill="#131d31"/>
+<text x="64" y="610" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="700" fill="#f8fafc" text-anchor="start"><tspan font-size="9.4" dy="-3.9">238</tspan><tspan dy="3.9">&#8203;</tspan>U</text>
+<text x="155" y="610" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">92 / 146</text>
+<text x="265" y="610" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400" fill="#e2e8f0" text-anchor="start">238.050788 u</text>
+<text x="400" y="610" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">99.274%</text>
+<text x="520" y="610" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#ef4444" text-anchor="start">4.468×10<tspan font-size="8.3" dy="-3.4">9</tspan><tspan dy="3.4">&#8203;</tspan> y · α</text>
+<rect x="760" y="96" width="496" height="560" rx="22" fill="#162033" stroke="#283548" stroke-width="1.2"/>
+<text x="784" y="134" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17" font-weight="800" fill="#f8fafc" text-anchor="start">Chemistry Glossary (242 Bilingual Terms)</text>
+<text x="784" y="156" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">Title-cased English terms · Instant bilingual fuzzy search</text>
+<rect x="782" y="174" width="452" height="82" rx="14" fill="#0f172a" stroke="#1e293b"/>
+<text x="798" y="201" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="700" fill="#93c5fd" text-anchor="start">Absolute Zero</text>
+<text x="798" y="225" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Lower limit of thermodynamic temperature (0 K</text>
+<text x="798" y="244" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">= −273.15 °C), where particles retain only zero-point energy.</text>
+<rect x="782" y="266" width="452" height="82" rx="14" fill="#0f172a" stroke="#1e293b"/>
+<text x="798" y="293" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="700" fill="#93c5fd" text-anchor="start">Avogadro Constant</text>
+<text x="798" y="317" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Exact number of constituent particles in one</text>
+<text x="798" y="336" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">mole: 6.02214076×10<tspan font-size="8.3" dy="-3.4">23</tspan><tspan dy="3.4">&#8203;</tspan> mol<tspan font-size="8.3" dy="-3.4">−1</tspan><tspan dy="3.4">&#8203;</tspan>.</text>
+<rect x="782" y="358" width="452" height="82" rx="14" fill="#0f172a" stroke="#1e293b"/>
+<text x="798" y="385" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="700" fill="#93c5fd" text-anchor="start">Electronegativity</text>
+<text x="798" y="409" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Tendency of an atom to attract shared electrons</text>
+<text x="798" y="428" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">in a chemical bond (Pauling scale peaks at F = 3.98).</text>
+<rect x="782" y="450" width="452" height="82" rx="14" fill="#0f172a" stroke="#1e293b"/>
+<text x="798" y="477" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="700" fill="#93c5fd" text-anchor="start">Le Chatelier's Principle</text>
+<text x="798" y="501" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">A dynamic equilibrium shifts to counteract any</text>
+<text x="798" y="520" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">imposed change in concentration, pressure, or temperature.</text>
+<rect x="782" y="542" width="452" height="82" rx="14" fill="#0f172a" stroke="#1e293b"/>
+<text x="798" y="569" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="700" fill="#93c5fd" text-anchor="start">Pauli Exclusion Principle</text>
+<text x="798" y="593" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">No two electrons in an atom can share the exact</text>
+<text x="798" y="612" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#cbd5e1" text-anchor="start">same set of four quantum numbers (n, l, m, m<tspan font-size="8.3" dy="2.8">s</tspan><tspan dy="-2.8">&#8203;</tspan>).</text>
+</svg>
