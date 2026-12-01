@@ -6,6 +6,19 @@ All notable changes to **Periodic Table PRO** are documented here. Starting from
 
 ---
 
+## [v1.1.0] - 2026-11-30
+
+### Added & Improved
+- **Localized Crystal Structures & Magnetic Properties**: Added authoritative Chinese translations for all 13 crystal structures (`FCC`, `BCC`, `HCP`, `Diamond`, etc.) and 6 magnetic orderings (`Diamagnetic`, `Paramagnetic`, `Ferromagnetic`, `Antiferromagnetic`, etc.) across Element Detail Modals, Comparisons, and 2× PNG Exports.
+- **Table 15 Equation Audit & Expansion (962 Entries)**:
+  - Restored missing organic equations (including ethanol elimination, intermolecular dehydration to diethyl ether, ester hydrolysis, lipid saponification/hydrogenation, and phenol ionization).
+  - Audited and corrected stoichiometric, charge-balance, and formula typos across the entire equation database.
+  - Split generic redox labels into **Oxidation (`氧化反应`)** and **Reduction (`还原反应`)** based on the primary reactant's left-to-right oxidation state change, and standardized `△` conditions to `△（加热）`.
+  - Enlarged equation typography (`text-lg sm:text-xl`) in Table 15.
+- **Upgraded Titration Plot Display (Same Color Palette)**: Added clean plot frame, solid $dpH/dV$ derivative curve, inline equivalence point readout, full-height vertical amber tracker line with auto-clamped floating tooltip pill, and bottom horizontal legend.
+
+---
+
 ## [v1.0.0] - 2026-11-30
 
 ### Added

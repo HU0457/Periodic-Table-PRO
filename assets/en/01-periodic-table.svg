@@ -18,7 +18,7 @@
   <text x="86" y="46" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="800" fill="#f8fafc" text-anchor="start">Periodic Table</text>
   <rect x="208" y="32" width="44" height="20" rx="10" fill="#3b2f16" stroke="#d97706"/>
   <text x="230" y="46" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="10.5" font-weight="700" fill="#fbbf24" text-anchor="middle">PRO</text>
-  <text x="86" y="65" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#94a3b8" text-anchor="start">v1.0.0</text>
+  <text x="86" y="65" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#94a3b8" text-anchor="start">v1.1.0</text>
   <rect x="412.0" y="30" width="456" height="38" rx="19" fill="#0f172a" stroke="#1e293b"/><rect x="420.0" y="34" width="76" height="30" rx="15" fill="#2563eb"/><text x="458.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">Table</text><text x="536.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">Search</text><text x="610.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">Lists</text><text x="696.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">Ref Tables</text><text x="804.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">Calculators</text>
   <circle cx="1184" cy="49" r="17" fill="#1e293b" stroke="#334155"/>
   <circle cx="1184" cy="49" r="7.2" fill="#fbbf24"/>
@@ -260,39 +260,39 @@
 <text x="1181" y="201" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#fff" text-anchor="middle">Export PNG</text>
 <text x="804" y="228" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">Transition Metal · 55.845 u · [Ar] 3d<tspan font-size="8.3" dy="-3.4">6</tspan><tspan dy="3.4">&#8203;</tspan> 4s<tspan font-size="8.3" dy="-3.4">2</tspan><tspan dy="3.4">&#8203;</tspan> · Shells 2, 8, 14, 2</text>
 <rect x="804" y="244" width="216" height="200" rx="16" fill="#0b1120" stroke="#1e293b"/>
-<circle cx="912" cy="340" r="28" fill="none" stroke="#334155" stroke-width="1.2"/>
-<circle cx="912.0" cy="312.0" r="3.5" fill="#38bdf8"/>
-<circle cx="912.0" cy="368.0" r="3.5" fill="#38bdf8"/>
-<circle cx="912" cy="340" r="48" fill="none" stroke="#334155" stroke-width="1.2"/>
-<circle cx="912.0" cy="292.0" r="3.5" fill="#38bdf8"/>
+<circle cx="892" cy="340" r="28" fill="none" stroke="#334155" stroke-width="1.2"/>
+<circle cx="892.0" cy="312.0" r="3.5" fill="#38bdf8"/>
+<circle cx="892.0" cy="368.0" r="3.5" fill="#38bdf8"/>
+<circle cx="892" cy="340" r="48" fill="none" stroke="#334155" stroke-width="1.2"/>
+<circle cx="892.0" cy="292.0" r="3.5" fill="#38bdf8"/>
 <circle cx="945.9" cy="306.1" r="3.5" fill="#38bdf8"/>
 <circle cx="960.0" cy="340.0" r="3.5" fill="#38bdf8"/>
 <circle cx="945.9" cy="373.9" r="3.5" fill="#38bdf8"/>
-<circle cx="912.0" cy="388.0" r="3.5" fill="#38bdf8"/>
+<circle cx="892.0" cy="388.0" r="3.5" fill="#38bdf8"/>
 <circle cx="878.1" cy="373.9" r="3.5" fill="#38bdf8"/>
 <circle cx="864.0" cy="340.0" r="3.5" fill="#38bdf8"/>
 <circle cx="878.1" cy="306.1" r="3.5" fill="#38bdf8"/>
-<circle cx="912" cy="340" r="68" fill="none" stroke="#334155" stroke-width="1.2"/>
-<circle cx="912.0" cy="272.0" r="3.5" fill="#38bdf8"/>
+<circle cx="892" cy="340" r="68" fill="none" stroke="#334155" stroke-width="1.2"/>
+<circle cx="892.0" cy="272.0" r="3.5" fill="#38bdf8"/>
 <circle cx="941.5" cy="278.7" r="3.5" fill="#38bdf8"/>
 <circle cx="965.2" cy="297.6" r="3.5" fill="#38bdf8"/>
 <circle cx="978.3" cy="324.9" r="3.5" fill="#38bdf8"/>
 <circle cx="978.3" cy="355.1" r="3.5" fill="#38bdf8"/>
 <circle cx="965.2" cy="382.4" r="3.5" fill="#38bdf8"/>
 <circle cx="941.5" cy="401.3" r="3.5" fill="#38bdf8"/>
-<circle cx="912.0" cy="408.0" r="3.5" fill="#38bdf8"/>
+<circle cx="892.0" cy="408.0" r="3.5" fill="#38bdf8"/>
 <circle cx="882.5" cy="401.3" r="3.5" fill="#38bdf8"/>
 <circle cx="858.8" cy="382.4" r="3.5" fill="#38bdf8"/>
 <circle cx="845.7" cy="355.1" r="3.5" fill="#38bdf8"/>
 <circle cx="845.7" cy="324.9" r="3.5" fill="#38bdf8"/>
 <circle cx="858.8" cy="297.6" r="3.5" fill="#38bdf8"/>
 <circle cx="882.5" cy="278.7" r="3.5" fill="#38bdf8"/>
-<circle cx="912" cy="340" r="86" fill="none" stroke="#334155" stroke-width="1.2"/>
-<circle cx="912.0" cy="254.0" r="3.5" fill="#38bdf8"/>
-<circle cx="912.0" cy="426.0" r="3.5" fill="#38bdf8"/>
-<circle cx="912" cy="340" r="15" fill="#d97706"/>
-<text x="912" y="344.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">Fe</text>
-<text x="912" y="437" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="10.5" font-weight="400" fill="#94a3b8" text-anchor="middle">Animated Bohr Shells</text>
+<circle cx="892" cy="340" r="86" fill="none" stroke="#334155" stroke-width="1.2"/>
+<circle cx="892.0" cy="254.0" r="3.5" fill="#38bdf8"/>
+<circle cx="892.0" cy="426.0" r="3.5" fill="#38bdf8"/>
+<circle cx="892" cy="340" r="15" fill="#d97706"/>
+<text x="892" y="344.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">Fe</text>
+<text x="892" y="437" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="10.5" font-weight="400" fill="#94a3b8" text-anchor="middle">Animated Bohr Shells</text>
 <rect x="1034" y="244" width="202" height="200" rx="16" fill="#0f172a" stroke="#1e293b"/>
 <text x="1048" y="268" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">Electroneg.</text>
 <text x="1222" y="268" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#f8fafc" text-anchor="end">1.83</text>
@@ -302,7 +302,7 @@
 <text x="1222" y="326" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#f8fafc" text-anchor="end">3134 K</text>
 <text x="1048" y="355" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">Density</text>
 <text x="1222" y="355" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#f8fafc" text-anchor="end">7.874 g/cm<tspan font-size="8.3" dy="-3.4">3</tspan><tspan dy="3.4">&#8203;</tspan></text>
-<text x="1048" y="384" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">Oxidation</text>
+<text x="1048" y="384" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">Reduction</text>
 <text x="1222" y="384" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#f8fafc" text-anchor="end">+2, +3</text>
 <text x="1048" y="413" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start">NFPA 704</text>
 <text x="1222" y="413" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#f8fafc" text-anchor="end">H:1 F:1 R:0</text>

@@ -4,11 +4,11 @@
   <p><strong>Single-file, zero-dependency, Material Design 3 interactive periodic table &amp; computational chemistry suite</strong></p>
 
   <p>
-    <img src="https://img.shields.io/badge/Version-v1.0.0-2563eb?style=flat-square" alt="Version v1.0.0" />
+    <img src="https://img.shields.io/badge/Version-v1.1.0-2563eb?style=flat-square" alt="Version v1.1.0" />
     <img src="https://img.shields.io/badge/Design-Material%20Design%203-7c3aed?style=flat-square" alt="Material Design 3" />
     <img src="https://img.shields.io/badge/Elements-118-059669?style=flat-square" alt="118 Elements" />
     <img src="https://img.shields.io/badge/Isotopes-3%2C281-0891b2?style=flat-square" alt="3,281 Isotopes" />
-    <img src="https://img.shields.io/badge/Equations-938-dc2626?style=flat-square" alt="938 Equations" />
+    <img src="https://img.shields.io/badge/Equations-962-dc2626?style=flat-square" alt="962 Equations" />
     <img src="https://img.shields.io/badge/Languages-ZH--CN%20%7C%20ZH--TW%20%7C%20EN-f59e0b?style=flat-square" alt="Trilingual" />
     <img src="https://img.shields.io/badge/License-MIT-475569?style=flat-square" alt="MIT License" />
   </p>
@@ -34,16 +34,16 @@
 ## Part I: Quick Start (Simple Guide)
 
 ### What Is Periodic Table PRO?
-**Periodic Table PRO (`v1.0.0`)** is a complete chemistry toolbox packed into **one standalone `index.html` file**. No installation, no build pipeline, and no backend server—just double-click `index.html` in any modern desktop or mobile browser.
+**Periodic Table PRO (`v1.1.0`)** is a complete chemistry toolbox packed into **one standalone `index.html` file**. No installation, no build pipeline, and no backend server—just double-click `index.html` in any modern desktop or mobile browser.
 
 ### 3-Step Quick Start
-1. **Unzip** the release archive `periodic-table-pro-v1.0.0.zip`.
+1. **Unzip** the release archive `periodic-table-pro-v1.1.0.zip`.
 2. **Open `index.html`** directly in Chrome, Edge, Safari, or Firefox.
 3. **Host Online (Optional)**: Push all extracted files to your GitHub repository's `main` branch and enable **Settings → Pages** (root folder) for instant web hosting.
 
 ### Key Highlights at a Glance
 - **Explore 118 Elements**: Drag the temperature slider (`0 K – 6,000 K`) to watch elements change phase in real time. Click any element for rotating Bohr electron shells, visible emission spectra, persistent personal notes, and 2× HiDPI PNG card export (including your notes).
-- **Instant Chemical Reference**: Browse **3,281 isotopes**, **242 glossary terms**, **15 interactive reference tables**, and **938 searchable chemical, ionic, electrode, and thermochemical equations** with **17 distinct color-coded reaction badges**.
+- **Instant Chemical Reference**: Browse **3,281 isotopes**, **242 glossary terms**, **15 interactive reference tables**, and **962 searchable chemical, ionic, electrode, and thermochemical equations** with **17 distinct color-coded reaction badges**.
 - **Solve Chemistry Math**: 7 built-in calculators including molar mass with a quick keypad, dilutions, Ideal Gas Law, mole converter, half-life decay curve, 226-reaction stoichiometry, and an **interactive acid-base titration curve** with mouse and mobile touch scrubbing.
 - **Built for Comfort**: Switch seamlessly between **English, Simplified Chinese, and Traditional Chinese**, toggle **Light/Dark mode**, and adjust across **5 global text sizes**.
 
@@ -58,7 +58,7 @@
 </p>
 
 The application is engineered as a **zero-dependency, four-layer single-file web architecture**:
-- **Embedded Offline Data Layer (`APP_DATA`)**: All datasets are compiled into an inline JSON payload (`118` elements across 3 locales + Latin, `3,281` nuclides, `242` glossary entries, `938` curated `doc_equations`, `226` balanced `reactions`, `42` ion tests, visible spectral lines, and `15` reference tables) requiring zero external APIs.
+- **Embedded Offline Data Layer (`APP_DATA`)**: All datasets are compiled into an inline JSON payload (`118` elements across 3 locales + Latin, `3,281` nuclides, `242` glossary entries, `962` curated `doc_equations`, `226` balanced `reactions`, `42` ion tests, visible spectral lines, and `15` reference tables) requiring zero external APIs.
 - **Computational Chemistry Engine**: Pure ES2020 solvers implementing recursive-descent formula & hydrate parsing, exact proton/charge-balance titration bisection, numerical first-derivative differentiation ($dpH/dV$), four-variable Ideal Gas Law solving, exponential decay kinetics, and photon energy conversion ($E = hc/\lambda$).
 - **Material Design 3 UI & Expressive Motion Layer**: Implements M3 surfaces, Expressive `linear()` spring curves, Web Animations API (WAAPI) FLIP grid reflows, origin-aware dialogs, `requestAnimationFrame` animated counters, and `getScreenCTM().inverse()` SVG coordinate mapping.
 - **Export & Local Persistence Layer**: Offscreen 2× HiDPI HTML5 Canvas PNG renderer (dynamically reflowing saved personal notes into the exported card) paired with guarded `localStorage` state persistence.
@@ -79,7 +79,7 @@ The application is engineered as a **zero-dependency, four-layer single-file web
 - **Element Detail Modal**:
   - **Rotating Bohr Electron Shells**: Animated K–Q shell electron orbitals matching each element's exact electron configuration.
   - **Visible Atomic Emission Spectrum (`380 – 750 nm`)**: Compact spectral line strip inside the modal; clicking opens a dedicated non-scrolling **Spectrum Detail Dialog** rendering relative line intensity heights, rainbow wavelength axis, photon energy ($E = hc/\lambda$ in eV), frequency ($
-u = c/\lambda$ in THz), and a scrollable spectral line table.
+  u = c/\lambda$ in THz), and a scrollable spectral line table.
   - **Complete Property Profile**: Physical, atomic, thermodynamic, electromagnetic properties, NFPA 704 hazard diamond, dedicated Isotopes tab, and persistent Personal Notes.
   - **2× HiDPI PNG Card Export**: Renders a crisp 2× resolution PNG summary card; when personal notes exist for the element, the canvas dynamically expands to typeset and embed the notes into the single exported image.
 
@@ -132,7 +132,7 @@ Desktop viewports use a **zero-global-scroll split layout** with independent sid
 | 12 | **Polycyclic Aromatic Hydrocarbons** | 14 PAHs with formulas, molar masses, and physical constants |
 | 13 | **Alkanes Table** | 8 fundamental alkanes with melting/boiling points and densities |
 | 14 | **Qualitative Ion Tests** | 42 cation & anion identification protocols with reagents, observations, and interference notes |
-| 15 | **Common Chemical & Ionic Equations** | **938 curated entries** (546 molecular + 301 ionic + 49 galvanic/electrolytic electrode + 42 thermochemical $\Delta H$ equations) with category tabs, instant search, and **17 distinct semantic badge colors** |
+| 15 | **Common Chemical & Ionic Equations** | **962 curated entries** (575 molecular + 298 ionic + 49 galvanic/electrolytic electrode + 42 thermochemical $\Delta H$ equations) with category tabs, instant search, and **17 distinct semantic badge colors** |
 
 ---
 

@@ -4,11 +4,11 @@
   <p><strong>单文件、零依赖、Material Design 3 风格的交互式化学元素周期表与专业化学计算平台</strong></p>
 
   <p>
-    <img src="https://img.shields.io/badge/Version-v1.0.0-2563eb?style=flat-square" alt="版本 v1.0.0" />
+    <img src="https://img.shields.io/badge/Version-v1.1.0-2563eb?style=flat-square" alt="版本 v1.1.0" />
     <img src="https://img.shields.io/badge/Design-Material%20Design%203-7c3aed?style=flat-square" alt="Material Design 3" />
     <img src="https://img.shields.io/badge/Elements-118-059669?style=flat-square" alt="118 种元素" />
     <img src="https://img.shields.io/badge/Isotopes-3%2C281-0891b2?style=flat-square" alt="3,281 条同位素" />
-    <img src="https://img.shields.io/badge/Equations-938-dc2626?style=flat-square" alt="938 条方程式" />
+    <img src="https://img.shields.io/badge/Equations-962-dc2626?style=flat-square" alt="962 条方程式" />
     <img src="https://img.shields.io/badge/Languages-简%20%7C%20繁%20%7C%20EN-f59e0b?style=flat-square" alt="简繁英三语" />
     <img src="https://img.shields.io/badge/License-MIT-475569?style=flat-square" alt="MIT 开源协议" />
   </p>
@@ -34,16 +34,16 @@
 ## 一、简洁易懂：快速上手
 
 ### 这是什么？
-**元素周期表 PRO (`v1.0.0`)** 是一款打包在 **单个 `index.html` 文件** 里的全能网页化学助手。无需安装软件、无需配置 Node/Python 环境、也无需联网后端，双击即可在电脑或手机浏览器中流畅使用。
+**元素周期表 PRO (`v1.1.0`)** 是一款打包在 **单个 `index.html` 文件** 里的全能网页化学助手。无需安装软件、无需配置 Node/Python 环境、也无需联网后端，双击即可在电脑或手机浏览器中流畅使用。
 
 ### 3 步开始使用
-1. **下载并解压** 发布包 `periodic-table-pro-v1.0.0.zip`。
+1. **下载并解压** 发布包 `periodic-table-pro-v1.1.0.zip`。
 2. **双击打开 `index.html`**，支持 Chrome、Edge、Safari、Firefox 等任意现代浏览器。
 3. **部署到线上（可选）**：直接将解压后的全部文件推送到 GitHub 仓库的 `main` 分支，在 **Settings → Pages** 中启用根目录部署即可在线分享。
 
 ### 核心亮点速览
 - **查元素**：118 种元素完整物性，拖动温度滑块实时查看固/液/气三态变化；点击任意元素查看旋转玻尔电子层、可见光发射光谱大图、记录个人笔记并一键导出 2 倍高清 PNG 卡片（自动包含笔记）。
-- **查资料**：内置 **3,281 条同位素**、**242 条双语化学词典**、**15 张专业化学参考表** 以及 **938 条化学/离子/电极/热化学方程式**（17 种反应类型配 17 种独立彩色标签，一搜即达）。
+- **查资料**：内置 **3,281 条同位素**、**242 条双语化学词典**、**15 张专业化学参考表** 以及 **962 条化学/离子/电极/热化学方程式**（17 种反应类型配 17 种独立彩色标签，一搜即达）。
 - **算化学**：自带 **7 项化学计算器**——分子质量（含扩展快捷键盘与输入记忆）、溶液浓度与稀释、理想气体状态方程、摩尔换算、放射性半衰期曲线、226 反应化学计量，以及支持鼠标/手机触控滑动的**专业酸碱滴定曲线模拟器**。
 - **随心定制**：支持 **简体中文 / 繁体中文 / English** 三语切换、**浅色 / 深色主题** 以及 **5 档全局字体大小**，桌面端与手机端均清晰易读。
 
@@ -58,7 +58,7 @@
 </p>
 
 本项目采用 **单文件四层解耦架构**（Single-File HTML5 + Inline ES2020 + Embedded JSON）：
-- **内嵌离线数据层 (`APP_DATA`)**：全量数据经结构化压缩内联于 `index.html` 中，包含 `elements`（118 条）、`isotopes`（3,281 条）、`terms`（242 条）与 `tables`（15 项参考表，含 938 条 `doc_equations`、226 条 `reactions`、42 项定性离子检验等），零外部 API 依赖。
+- **内嵌离线数据层 (`APP_DATA`)**：全量数据经结构化压缩内联于 `index.html` 中，包含 `elements`（118 条）、`isotopes`（3,281 条）、`terms`（242 条）与 `tables`（15 项参考表，含 962 条 `doc_equations`、226 条 `reactions`、42 项定性离子检验等），零外部 API 依赖。
 - **化学与物理计算引擎**：纯原生 JavaScript 数值求解器，无第三方数学库依赖，支持嵌套括号化学式递归下降解析、酸碱滴定精确电荷平衡二分求解、一阶数值微商 ($dpH/dV$)、理想气体状态方程四元反解、指数衰变积分与光子能量换算 ($E = hc/\lambda$)。
 - **Material Design 3 界面与动效层**：遵循 Material Design 3 设计规范，结合 Expressive `linear()` 弹簧缓动函数、Web Animations API (WAAPI) FLIP 网格重排动画、原位展开弹窗动效、`requestAnimationFrame` 数值平滑过渡与 SVG 逆矩阵坐标映射。
 - **导出与本地持久化层**：基于 HTML5 Canvas 2D 实现 2× HiDPI 元素信息卡 PNG 渲染导出（动态排版并拼接用户笔记），所有偏好设置、个人笔记与计算器历史输入均通过带异常捕获的 `localStorage` 本地安全保存。
@@ -79,7 +79,7 @@
 - **元素详情模态卡片**：
   - **旋转玻尔电子壳层模型**：根据电子层排布（K–Q 层）实时绘制并平滑旋转各层轨道电子。
   - **可见光原子发射光谱 (`380 – 750 nm`)**：卡片内嵌入紧凑光谱分布条，点击后弹出独立 **光谱详情对话框**（外框无滚动、内部谱线表独立滚动），按相对强度精确绘制每条谱线柱高，同时计算并列出波长 ($\lambda$/nm)、光子能量 ($E = hc/\lambda$/eV) 与频率 ($
-u = c/\lambda$/THz)。
+  u = c/\lambda$/THz)。
   - **全维度化学档案**：涵盖物理性质、原子性质、热力学性质、电磁性质、NFPA 704 危险品四色菱形标识、拉丁名与发现史，并设独立「同位素」与「个人笔记」标签页。
   - **2× 高清 PNG 卡片导出**：通过 Canvas 2D 离屏 2 倍分辨率绘制元素摘要卡片；当该元素存在已保存的个人笔记时，自动动态扩展画布高度并将笔记内容一并排版导出为单张高清图片。
 
@@ -132,7 +132,7 @@ u = c/\lambda$/THz)。
 | 12 | **多环芳烃 (PAHs) 表** | 14 种典型多环芳烃分子式、分子量与物理性质 |
 | 13 | **常见烷烃表** | 8 种基础直链烷烃熔点、沸点与密度数据 |
 | 14 | **定性分析 / 常见离子检验表** | 42 项常见阳离子与阴离子的检验试剂、特征现象、离子方程式与干扰排除说明 |
-| 15 | **常见化学方程式 / 离子方程式表** | 全量收录 **938 条**（546 条化学方程式 + 301 条离子方程式 + 49 条原电池/电解池电极反应 + 42 条热化学方程式 $\Delta H$），支持分类切换、即时全文检索，并为全部 **17 种反应类型**分配互不重复的独立语义配色标签 |
+| 15 | **常见化学方程式 / 离子方程式表** | 全量收录 **962 条**（575 条化学方程式 + 298 条离子方程式 + 49 条原电池/电解池电极反应 + 42 条热化学方程式 $\Delta H$），支持分类切换、即时全文检索，并为全部 **17 种反应类型**分配互不重复的独立语义配色标签 |
 
 ---
 
