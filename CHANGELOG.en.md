@@ -6,7 +6,22 @@ All notable changes to **Periodic Table PRO** are documented here. Starting from
 
 ---
 
-## [v1.1.0] - 2026-11-30
+## [v1.2.0] - 2026-12-03
+
+### Added & Improved
+- **Material Design 3 Floating-Pill Scrollbars & Larger SVG Illustration Typography**: Upgraded all vertical and horizontal scrollbars to sleek M3 overlay-style pill thumbs with transparent tracks, primary-tint hover/active states, and zero legacy arrows across Chromium, Safari, and Firefox; enlarged typography across all 12 Chinese & English README SVG diagrams for better readability.
+- **Categorized Chemistry Glossary with 6 Distinct Color-Coded Badges**: Organized the glossary into **Matter & Composition**, **Structure & Notation**, **Reaction Types**, **Fundamental Concepts**, **Lab & Apparatus**, and **Chemistry Branches** with category filter pills and distinct Light/Dark badges.
+- **Expanded & Fact-Checked Glossary (342 Bilingual Terms)**: Integrated all terms from the chemistry terminology compendium plus high-frequency essentials (volumetric flask, Erlenmeyer flask, coordinate/hydrogen bonds, hybrid orbitals, Tyndall effect, Hess's law, etc.) with concise, verified bilingual definitions.
+
+### Fixed
+- **Chromium 121+ MD3 Scrollbar & Modal Scroll-Reset Fix**: Scoped `scrollbar-width`/`scrollbar-color` strictly to Firefox via `@supports not selector(::-webkit-scrollbar)` so Chrome/Edge/Safari render true M3 floating capsule scrollbars; reset Element Detail Modal scroll position to top on every open/close; rebuilt all 12 bilingual SVG illustrations with larger non-overlapping typography and restored the `v1.0.0` SemVer baseline in README.
+- **Continuous Typing in Glossary Search**: Decoupled the search input from grid re-rendering so typing (including CJK IME composition) never loses focus.
+- **Absolute Zero Factual Correction**: Corrected legacy Absolute Zero entry from `−273.16 °C` to the exact **`−273.15 °C` (`−459.67 °F`)**.
+- **Element Modal Click Fix**: Updated `trCrys()` / `trMag()` to read `state.lang` via `t()`, resolving the element card click error.
+
+---
+
+## [v1.1.0] - 2026-12-01
 
 ### Added & Improved
 - **Localized Crystal Structures & Magnetic Properties**: Added authoritative Chinese translations for all 13 crystal structures (`FCC`, `BCC`, `HCP`, `Diamond`, etc.) and 6 magnetic orderings (`Diamagnetic`, `Paramagnetic`, `Ferromagnetic`, `Antiferromagnetic`, etc.) across Element Detail Modals, Comparisons, and 2× PNG Exports.

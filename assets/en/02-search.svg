@@ -1,138 +1,103 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 680" width="1280" height="680">
-<rect width="1280" height="680" rx="22" fill="#0b1120"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+<rect width="1280" height="720" rx="22" fill="#0b1120"/>
 <g>
-  <rect x="24" y="20" width="1232" height="58" rx="29" fill="#162033" stroke="#283548" stroke-width="1.2"/>
+  <rect x="24" y="16" width="1232" height="64" rx="32" fill="#162033" stroke="#283548" stroke-width="1.2"/>
   <g>
-  <rect x="40.0" y="31.0" width="36" height="36" rx="8.6" fill="#1d3a70" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="1.5"/>
-  <g transform="translate(58,49)">
-    <ellipse rx="5.0" ry="12.2" fill="none" stroke="#60a5fa" stroke-width="1.6"/>
-    <ellipse rx="5.0" ry="12.2" fill="none" stroke="#a78bfa" stroke-width="1.6" transform="rotate(60)"/>
-    <ellipse rx="5.0" ry="12.2" fill="none" stroke="#38bdf8" stroke-width="1.6" transform="rotate(-60)"/>
-    <circle r="3.1" fill="#fbbf24"/>
-    <circle cx="8.6" cy="-6.5" r="1.6" fill="#0f2347" stroke="#7dd3fc" stroke-width="1.28"/>
-    <circle cx="-10.8" cy="-2.5" r="1.6" fill="#0f2347" stroke="#c4b5fd" stroke-width="1.28"/>
-    <circle cx="-3.2" cy="10.1" r="1.6" fill="#0f2347" stroke="#93c5fd" stroke-width="1.28"/>
+  <rect x="40.0" y="28.0" width="40" height="40" rx="9.6" fill="#1d3a70" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="1.5"/>
+  <g transform="translate(60,48)">
+    <ellipse rx="5.6" ry="13.6" fill="none" stroke="#60a5fa" stroke-width="1.8"/>
+    <ellipse rx="5.6" ry="13.6" fill="none" stroke="#a78bfa" stroke-width="1.8" transform="rotate(60)"/>
+    <ellipse rx="5.6" ry="13.6" fill="none" stroke="#38bdf8" stroke-width="1.8" transform="rotate(-60)"/>
+    <circle r="3.4" fill="#fbbf24"/>
+    <circle cx="9.6" cy="-7.2" r="1.8" fill="#0f2347" stroke="#7dd3fc" stroke-width="1.44"/>
+    <circle cx="-12.0" cy="-2.8" r="1.8" fill="#0f2347" stroke="#c4b5fd" stroke-width="1.44"/>
+    <circle cx="-3.6" cy="11.2" r="1.8" fill="#0f2347" stroke="#93c5fd" stroke-width="1.44"/>
   </g>
 </g>
-  <text x="86" y="46" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="800" fill="#f8fafc" text-anchor="start">Periodic Table</text>
-  <rect x="208" y="32" width="44" height="20" rx="10" fill="#3b2f16" stroke="#d97706"/>
-  <text x="230" y="46" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="10.5" font-weight="700" fill="#fbbf24" text-anchor="middle">PRO</text>
-  <text x="86" y="65" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#94a3b8" text-anchor="start">v1.1.0</text>
-  <rect x="412.0" y="30" width="456" height="38" rx="19" fill="#0f172a" stroke="#1e293b"/><text x="458.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">Table</text><rect x="496.0" y="34" width="80" height="30" rx="15" fill="#2563eb"/><text x="536.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">Search</text><text x="610.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">Lists</text><text x="696.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">Ref Tables</text><text x="804.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">Calculators</text>
-  <circle cx="1184" cy="49" r="17" fill="#1e293b" stroke="#334155"/>
-  <circle cx="1184" cy="49" r="7.2" fill="#fbbf24"/>
-  <circle cx="1187.5" cy="46.8" r="6" fill="#1e293b"/>
-  <circle cx="1226" cy="49" r="17" fill="#1e293b" stroke="#334155"/>
-  <line x1="1230.5" y1="49.0" x2="1234.2" y2="49.0" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/><line x1="1229.2" y1="52.2" x2="1231.8" y2="54.8" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/><line x1="1226.0" y1="53.5" x2="1226.0" y2="57.2" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/><line x1="1222.8" y1="52.2" x2="1220.2" y2="54.8" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/><line x1="1221.5" y1="49.0" x2="1217.8" y2="49.0" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/><line x1="1222.8" y1="45.8" x2="1220.2" y2="43.2" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/><line x1="1226.0" y1="44.5" x2="1226.0" y2="40.8" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/><line x1="1229.2" y1="45.8" x2="1231.8" y2="43.2" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/>
-  <circle cx="1226" cy="49" r="5" fill="#1e293b" stroke="#cbd5e1" stroke-width="1.8"/>
-  <circle cx="1226" cy="49" r="1.8" fill="#cbd5e1"/>
+  <text x="90" y="46" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="800" fill="#f8fafc" text-anchor="start">Periodic Table</text>
+  <rect x="234" y="30" width="48" height="22" rx="11" fill="#3b2f16" stroke="#d97706"/>
+  <text x="258" y="46" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="700" fill="#fbbf24" text-anchor="middle">PRO</text>
+  <text x="90" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#94a3b8" text-anchor="start">v1.2.0</text>
+  <rect x="426.0" y="26" width="468" height="44" rx="22" fill="#0f172a" stroke="#1e293b"/><text x="479.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#94a3b8" text-anchor="middle">Table</text><rect x="524.0" y="30" width="94" height="36" rx="18" fill="#2563eb"/><text x="571.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">Search</text><text x="660.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#94a3b8" text-anchor="middle">Lists</text><text x="749.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#94a3b8" text-anchor="middle">Tables</text><text x="841.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#94a3b8" text-anchor="middle">Tools</text>
+  <circle cx="1180" cy="48" r="18" fill="#1e293b" stroke="#334155"/>
+  <circle cx="1180" cy="48" r="7.5" fill="#fbbf24"/>
+  <circle cx="1183.5" cy="45.8" r="6.2" fill="#1e293b"/>
+  <circle cx="1224" cy="48" r="18" fill="#1e293b" stroke="#334155"/>
+  <circle cx="1224" cy="48" r="5.5" fill="none" stroke="#cbd5e1" stroke-width="2.2"/>
 </g>
-<rect x="24" y="96" width="1232" height="128" rx="22" fill="#162033" stroke="#283548" stroke-width="1.2"/>
-<rect x="48" y="116" width="432" height="42" rx="21" fill="#0f172a" stroke="#3b82f6" stroke-width="1.5"/>
-<circle cx="70" cy="136" r="5" fill="none" stroke="#64748b" stroke-width="1.6"/><line x1="73.6" y1="139.6" x2="77.8" y2="143.8" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
-<text x="88" y="142" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#f8fafc" text-anchor="start">Transition / Fe / 26...</text>
-<rect x="498" y="116" width="364" height="42" rx="21" fill="#0f172a" stroke="#334155"/>
-<text x="575" y="141" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="500" fill="#94a3b8" text-anchor="middle">All States</text>
-<rect x="592" y="120" width="88" height="34" rx="17" fill="#2563eb"/>
-<text x="636" y="141" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">Solid</text>
-<text x="726" y="141" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="500" fill="#94a3b8" text-anchor="middle">Liquid</text>
-<text x="816" y="141" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="500" fill="#94a3b8" text-anchor="middle">Gas</text>
-<rect x="880" y="116" width="188" height="42" rx="21" fill="#0f172a" stroke="#334155"/>
-<text x="974" y="141" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="500" fill="#e2e8f0" text-anchor="middle">Family: Transition</text>
-<rect x="1084" y="116" width="148" height="42" rx="21" fill="#0f172a" stroke="#334155"/>
-<text x="1158" y="141" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="500" fill="#e2e8f0" text-anchor="middle">Sort: Mass ↓</text>
-<text x="48" y="196" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12.5" font-weight="400" fill="#94a3b8" text-anchor="start">37 matching elements · Combine keyword, physical state, family, and property sorting</text>
-<rect x="1130" y="176" width="102" height="32" rx="16" fill="#1e293b" stroke="#475569"/>
-<text x="1181" y="196" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700" fill="#cbd5e1" text-anchor="middle">Reset Filters</text>
-<rect x="24" y="244" width="398" height="124" rx="18" fill="#162033" stroke="#283548" stroke-width="1.2"/>
-<rect x="40" y="262" width="72" height="88" rx="14" fill="#422006" stroke="#eab308" stroke-width="1.4"/>
-<text x="49" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#fde68a" text-anchor="start">79</text>
-<text x="76" y="312" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="800" fill="#ffffff" text-anchor="middle">Au</text>
-<text x="76" y="338" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="400" fill="#fef3c7" text-anchor="middle">Gold</text>
-<text x="130" y="282" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc" text-anchor="start">Gold (Au)</text>
-<rect x="340" y="264" width="66" height="24" rx="12" fill="#0c4a6e"/>
-<text x="373" y="280" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="700" fill="#7dd3fc" text-anchor="middle">Solid</text>
-<text x="130" y="314" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#cbd5e1" text-anchor="start">Mass: 196.97 u   EN: 2.54</text>
-<text x="130" y="342" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#94a3b8" text-anchor="start">Density: 19.30 g/cm<tspan font-size="8.6" dy="-3.6">3</tspan><tspan dy="3.6">&#8203;</tspan>   MP: 1337 K</text>
-<rect x="441" y="244" width="398" height="124" rx="18" fill="#162033" stroke="#283548" stroke-width="1.2"/>
-<rect x="457" y="262" width="72" height="88" rx="14" fill="#422006" stroke="#eab308" stroke-width="1.4"/>
-<text x="466" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#fde68a" text-anchor="start">78</text>
-<text x="493" y="312" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="800" fill="#ffffff" text-anchor="middle">Pt</text>
-<text x="493" y="338" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="400" fill="#fef3c7" text-anchor="middle">Platin</text>
-<text x="547" y="282" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc" text-anchor="start">Platinum (Pt)</text>
-<rect x="757" y="264" width="66" height="24" rx="12" fill="#0c4a6e"/>
-<text x="790" y="280" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="700" fill="#7dd3fc" text-anchor="middle">Solid</text>
-<text x="547" y="314" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#cbd5e1" text-anchor="start">Mass: 195.08 u   EN: 2.28</text>
-<text x="547" y="342" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#94a3b8" text-anchor="start">Density: 21.45 g/cm<tspan font-size="8.6" dy="-3.6">3</tspan><tspan dy="3.6">&#8203;</tspan>   MP: 2041 K</text>
-<rect x="858" y="244" width="398" height="124" rx="18" fill="#162033" stroke="#283548" stroke-width="1.2"/>
-<rect x="874" y="262" width="72" height="88" rx="14" fill="#422006" stroke="#eab308" stroke-width="1.4"/>
-<text x="883" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#fde68a" text-anchor="start">74</text>
-<text x="890" y="312" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="800" fill="#ffffff" text-anchor="middle">W</text>
-<text x="890" y="338" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="400" fill="#fef3c7" text-anchor="middle">Tungst</text>
-<text x="964" y="282" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc" text-anchor="start">Tungsten (W)</text>
-<rect x="1174" y="264" width="66" height="24" rx="12" fill="#0c4a6e"/>
-<text x="1207" y="280" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="700" fill="#7dd3fc" text-anchor="middle">Solid</text>
-<text x="964" y="314" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#cbd5e1" text-anchor="start">Mass: 183.84 u   EN: 2.36</text>
-<text x="964" y="342" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#94a3b8" text-anchor="start">Density: 19.25 g/cm<tspan font-size="8.6" dy="-3.6">3</tspan><tspan dy="3.6">&#8203;</tspan>   MP: 3695 K</text>
-<rect x="24" y="384" width="398" height="124" rx="18" fill="#162033" stroke="#283548" stroke-width="1.2"/>
-<rect x="40" y="402" width="72" height="88" rx="14" fill="#422006" stroke="#eab308" stroke-width="1.4"/>
-<text x="49" y="418" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#fde68a" text-anchor="start">47</text>
-<text x="76" y="452" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="800" fill="#ffffff" text-anchor="middle">Ag</text>
-<text x="76" y="478" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="400" fill="#fef3c7" text-anchor="middle">Silver</text>
-<text x="130" y="422" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc" text-anchor="start">Silver (Ag)</text>
-<rect x="340" y="404" width="66" height="24" rx="12" fill="#0c4a6e"/>
-<text x="373" y="420" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="700" fill="#7dd3fc" text-anchor="middle">Solid</text>
-<text x="130" y="454" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#cbd5e1" text-anchor="start">Mass: 107.87 u   EN: 1.93</text>
-<text x="130" y="482" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#94a3b8" text-anchor="start">Density: 10.49 g/cm<tspan font-size="8.6" dy="-3.6">3</tspan><tspan dy="3.6">&#8203;</tspan>   MP: 1235 K</text>
-<rect x="441" y="384" width="398" height="124" rx="18" fill="#162033" stroke="#283548" stroke-width="1.2"/>
-<rect x="457" y="402" width="72" height="88" rx="14" fill="#422006" stroke="#eab308" stroke-width="1.4"/>
-<text x="466" y="418" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#fde68a" text-anchor="start">30</text>
-<text x="493" y="452" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="800" fill="#ffffff" text-anchor="middle">Zn</text>
-<text x="493" y="478" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="400" fill="#fef3c7" text-anchor="middle">Zinc</text>
-<text x="547" y="422" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc" text-anchor="start">Zinc (Zn)</text>
-<rect x="757" y="404" width="66" height="24" rx="12" fill="#0c4a6e"/>
-<text x="790" y="420" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="700" fill="#7dd3fc" text-anchor="middle">Solid</text>
-<text x="547" y="454" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#cbd5e1" text-anchor="start">Mass: 65.38 u   EN: 1.65</text>
-<text x="547" y="482" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#94a3b8" text-anchor="start">Density: 7.14 g/cm<tspan font-size="8.6" dy="-3.6">3</tspan><tspan dy="3.6">&#8203;</tspan>   MP: 693 K</text>
-<rect x="858" y="384" width="398" height="124" rx="18" fill="#162033" stroke="#283548" stroke-width="1.2"/>
-<rect x="874" y="402" width="72" height="88" rx="14" fill="#422006" stroke="#eab308" stroke-width="1.4"/>
-<text x="883" y="418" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#fde68a" text-anchor="start">29</text>
-<text x="890" y="452" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="800" fill="#ffffff" text-anchor="middle">Cu</text>
-<text x="890" y="478" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="400" fill="#fef3c7" text-anchor="middle">Copper</text>
-<text x="964" y="422" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc" text-anchor="start">Copper (Cu)</text>
-<rect x="1174" y="404" width="66" height="24" rx="12" fill="#0c4a6e"/>
-<text x="1207" y="420" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="700" fill="#7dd3fc" text-anchor="middle">Solid</text>
-<text x="964" y="454" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#cbd5e1" text-anchor="start">Mass: 63.55 u   EN: 1.90</text>
-<text x="964" y="482" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#94a3b8" text-anchor="start">Density: 8.96 g/cm<tspan font-size="8.6" dy="-3.6">3</tspan><tspan dy="3.6">&#8203;</tspan>   MP: 1358 K</text>
-<rect x="24" y="524" width="398" height="124" rx="18" fill="#162033" stroke="#283548" stroke-width="1.2"/>
-<rect x="40" y="542" width="72" height="88" rx="14" fill="#422006" stroke="#eab308" stroke-width="1.4"/>
-<text x="49" y="558" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#fde68a" text-anchor="start">26</text>
-<text x="76" y="592" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="800" fill="#ffffff" text-anchor="middle">Fe</text>
-<text x="76" y="618" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="400" fill="#fef3c7" text-anchor="middle">Iron</text>
-<text x="130" y="562" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc" text-anchor="start">Iron (Fe)</text>
-<rect x="340" y="544" width="66" height="24" rx="12" fill="#0c4a6e"/>
-<text x="373" y="560" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="700" fill="#7dd3fc" text-anchor="middle">Solid</text>
-<text x="130" y="594" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#cbd5e1" text-anchor="start">Mass: 55.85 u   EN: 1.83</text>
-<text x="130" y="622" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#94a3b8" text-anchor="start">Density: 7.87 g/cm<tspan font-size="8.6" dy="-3.6">3</tspan><tspan dy="3.6">&#8203;</tspan>   MP: 1811 K</text>
-<rect x="441" y="524" width="398" height="124" rx="18" fill="#162033" stroke="#283548" stroke-width="1.2"/>
-<rect x="457" y="542" width="72" height="88" rx="14" fill="#422006" stroke="#eab308" stroke-width="1.4"/>
-<text x="466" y="558" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#fde68a" text-anchor="start">25</text>
-<text x="493" y="592" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="800" fill="#ffffff" text-anchor="middle">Mn</text>
-<text x="493" y="618" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="400" fill="#fef3c7" text-anchor="middle">Mangan</text>
-<text x="547" y="562" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc" text-anchor="start">Manganese (Mn)</text>
-<rect x="757" y="544" width="66" height="24" rx="12" fill="#0c4a6e"/>
-<text x="790" y="560" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="700" fill="#7dd3fc" text-anchor="middle">Solid</text>
-<text x="547" y="594" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#cbd5e1" text-anchor="start">Mass: 54.94 u   EN: 1.55</text>
-<text x="547" y="622" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#94a3b8" text-anchor="start">Density: 7.21 g/cm<tspan font-size="8.6" dy="-3.6">3</tspan><tspan dy="3.6">&#8203;</tspan>   MP: 1519 K</text>
-<rect x="858" y="524" width="398" height="124" rx="18" fill="#162033" stroke="#283548" stroke-width="1.2"/>
-<rect x="874" y="542" width="72" height="88" rx="14" fill="#422006" stroke="#eab308" stroke-width="1.4"/>
-<text x="883" y="558" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#fde68a" text-anchor="start">22</text>
-<text x="890" y="592" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="800" fill="#ffffff" text-anchor="middle">Ti</text>
-<text x="890" y="618" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="400" fill="#fef3c7" text-anchor="middle">Titani</text>
-<text x="964" y="562" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc" text-anchor="start">Titanium (Ti)</text>
-<rect x="1174" y="544" width="66" height="24" rx="12" fill="#0c4a6e"/>
-<text x="1207" y="560" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11" font-weight="700" fill="#7dd3fc" text-anchor="middle">Solid</text>
-<text x="964" y="594" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#cbd5e1" text-anchor="start">Mass: 47.87 u   EN: 1.54</text>
-<text x="964" y="622" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="400" fill="#94a3b8" text-anchor="start">Density: 4.51 g/cm<tspan font-size="8.6" dy="-3.6">3</tspan><tspan dy="3.6">&#8203;</tspan>   MP: 1941 K</text>
+<rect x="24" y="96" width="1232" height="122" rx="22" fill="#162033" stroke="#283548" stroke-width="1.2"/>
+<rect x="48" y="114" width="380" height="44" rx="22" fill="#0f172a" stroke="#3b82f6" stroke-width="1.6"/>
+<text x="72" y="142" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#f8fafc" text-anchor="start">Transition / Fe / 26...</text>
+<rect x="444" y="114" width="376" height="44" rx="22" fill="#0f172a" stroke="#334155"/>
+<text x="494" y="141" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="500" fill="#94a3b8" text-anchor="middle">All</text>
+<rect x="542" y="119" width="88" height="34" rx="17" fill="#2563eb"/>
+<text x="586" y="141" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Solid</text>
+<text x="678" y="141" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="500" fill="#94a3b8" text-anchor="middle">Liquid</text>
+<text x="770" y="141" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="500" fill="#94a3b8" text-anchor="middle">Gas</text>
+<rect x="836" y="114" width="198" height="44" rx="22" fill="#0f172a" stroke="#334155"/>
+<text x="935" y="141" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="500" fill="#e2e8f0" text-anchor="middle">Family: Transition</text>
+<rect x="1048" y="114" width="184" height="44" rx="22" fill="#0f172a" stroke="#334155"/>
+<text x="1140" y="141" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="500" fill="#e2e8f0" text-anchor="middle">Sort: Mass ↓</text>
+<text x="48" y="196" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="400" fill="#94a3b8" text-anchor="start">37 matching elements · Combine keyword, state, family &amp; sorting</text>
+<rect x="24" y="238" width="606" height="142" rx="18" fill="#162033" stroke="#283548" stroke-width="1.2"/>
+<rect x="42" y="256" width="88" height="106" rx="14" fill="#422006" stroke="#eab308" stroke-width="1.5"/>
+<text x="52" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#fde68a" text-anchor="start">79</text>
+<text x="86" y="316" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">Au</text>
+<text x="86" y="346" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#fef3c7" text-anchor="middle">Gold</text>
+<text x="150" y="282" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="800" fill="#f8fafc" text-anchor="start">Gold (Au)</text>
+<rect x="534" y="260" width="76" height="30" rx="15" fill="#0c4a6e"/>
+<text x="572" y="280" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="700" fill="#7dd3fc" text-anchor="middle">Solid</text>
+<text x="150" y="320" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#cbd5e1" text-anchor="start">Mass: 196.97 u    EN: 2.54</text>
+<text x="150" y="352" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#94a3b8" text-anchor="start">Density: 19.30 g/cm<tspan font-size="11.2" dy="-4.6">3</tspan><tspan dy="4.6">&#8203;</tspan>    MP: 1337 K</text>
+<rect x="650" y="238" width="606" height="142" rx="18" fill="#162033" stroke="#283548" stroke-width="1.2"/>
+<rect x="668" y="256" width="88" height="106" rx="14" fill="#422006" stroke="#eab308" stroke-width="1.5"/>
+<text x="678" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#fde68a" text-anchor="start">78</text>
+<text x="712" y="316" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">Pt</text>
+<text x="712" y="346" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#fef3c7" text-anchor="middle">Platinu</text>
+<text x="776" y="282" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="800" fill="#f8fafc" text-anchor="start">Platinum (Pt)</text>
+<rect x="1160" y="260" width="76" height="30" rx="15" fill="#0c4a6e"/>
+<text x="1198" y="280" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="700" fill="#7dd3fc" text-anchor="middle">Solid</text>
+<text x="776" y="320" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#cbd5e1" text-anchor="start">Mass: 195.08 u    EN: 2.28</text>
+<text x="776" y="352" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#94a3b8" text-anchor="start">Density: 21.45 g/cm<tspan font-size="11.2" dy="-4.6">3</tspan><tspan dy="4.6">&#8203;</tspan>    MP: 2041 K</text>
+<rect x="24" y="398" width="606" height="142" rx="18" fill="#162033" stroke="#283548" stroke-width="1.2"/>
+<rect x="42" y="416" width="88" height="106" rx="14" fill="#422006" stroke="#eab308" stroke-width="1.5"/>
+<text x="52" y="436" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#fde68a" text-anchor="start">74</text>
+<text x="86" y="476" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">W</text>
+<text x="86" y="506" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#fef3c7" text-anchor="middle">Tungste</text>
+<text x="150" y="442" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="800" fill="#f8fafc" text-anchor="start">Tungsten (W)</text>
+<rect x="534" y="420" width="76" height="30" rx="15" fill="#0c4a6e"/>
+<text x="572" y="440" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="700" fill="#7dd3fc" text-anchor="middle">Solid</text>
+<text x="150" y="480" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#cbd5e1" text-anchor="start">Mass: 183.84 u    EN: 2.36</text>
+<text x="150" y="512" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#94a3b8" text-anchor="start">Density: 19.25 g/cm<tspan font-size="11.2" dy="-4.6">3</tspan><tspan dy="4.6">&#8203;</tspan>    MP: 3695 K</text>
+<rect x="650" y="398" width="606" height="142" rx="18" fill="#162033" stroke="#283548" stroke-width="1.2"/>
+<rect x="668" y="416" width="88" height="106" rx="14" fill="#422006" stroke="#eab308" stroke-width="1.5"/>
+<text x="678" y="436" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#fde68a" text-anchor="start">47</text>
+<text x="712" y="476" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">Ag</text>
+<text x="712" y="506" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#fef3c7" text-anchor="middle">Silver</text>
+<text x="776" y="442" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="800" fill="#f8fafc" text-anchor="start">Silver (Ag)</text>
+<rect x="1160" y="420" width="76" height="30" rx="15" fill="#0c4a6e"/>
+<text x="1198" y="440" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="700" fill="#7dd3fc" text-anchor="middle">Solid</text>
+<text x="776" y="480" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#cbd5e1" text-anchor="start">Mass: 107.87 u    EN: 1.93</text>
+<text x="776" y="512" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#94a3b8" text-anchor="start">Density: 10.49 g/cm<tspan font-size="11.2" dy="-4.6">3</tspan><tspan dy="4.6">&#8203;</tspan>    MP: 1235 K</text>
+<rect x="24" y="558" width="606" height="142" rx="18" fill="#162033" stroke="#283548" stroke-width="1.2"/>
+<rect x="42" y="576" width="88" height="106" rx="14" fill="#422006" stroke="#eab308" stroke-width="1.5"/>
+<text x="52" y="596" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#fde68a" text-anchor="start">29</text>
+<text x="86" y="636" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">Cu</text>
+<text x="86" y="666" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#fef3c7" text-anchor="middle">Copper</text>
+<text x="150" y="602" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="800" fill="#f8fafc" text-anchor="start">Copper (Cu)</text>
+<rect x="534" y="580" width="76" height="30" rx="15" fill="#0c4a6e"/>
+<text x="572" y="600" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="700" fill="#7dd3fc" text-anchor="middle">Solid</text>
+<text x="150" y="640" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#cbd5e1" text-anchor="start">Mass: 63.55 u    EN: 1.90</text>
+<text x="150" y="672" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#94a3b8" text-anchor="start">Density: 8.96 g/cm<tspan font-size="11.2" dy="-4.6">3</tspan><tspan dy="4.6">&#8203;</tspan>    MP: 1358 K</text>
+<rect x="650" y="558" width="606" height="142" rx="18" fill="#162033" stroke="#283548" stroke-width="1.2"/>
+<rect x="668" y="576" width="88" height="106" rx="14" fill="#422006" stroke="#eab308" stroke-width="1.5"/>
+<text x="678" y="596" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#fde68a" text-anchor="start">26</text>
+<text x="712" y="636" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">Fe</text>
+<text x="712" y="666" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#fef3c7" text-anchor="middle">Iron</text>
+<text x="776" y="602" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="800" fill="#f8fafc" text-anchor="start">Iron (Fe)</text>
+<rect x="1160" y="580" width="76" height="30" rx="15" fill="#0c4a6e"/>
+<text x="1198" y="600" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="700" fill="#7dd3fc" text-anchor="middle">Solid</text>
+<text x="776" y="640" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#cbd5e1" text-anchor="start">Mass: 55.85 u    EN: 1.83</text>
+<text x="776" y="672" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#94a3b8" text-anchor="start">Density: 7.87 g/cm<tspan font-size="11.2" dy="-4.6">3</tspan><tspan dy="4.6">&#8203;</tspan>    MP: 1811 K</text>
 </svg>
