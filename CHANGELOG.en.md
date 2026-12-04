@@ -6,6 +6,19 @@ All notable changes to **Periodic Table PRO** are documented here. Starting from
 
 ---
 
+## [v1.3.0] - 2026-12-04
+
+### Added
+- **New Chemical Common Names Section (124 Curated Entries)**: Added a dedicated **🏷️ Common Names** tab between Chemistry Glossary and Element Notes in Pro Tools, organized into 6 color-coded categories (Daily & Medical, Salts & Alkalis, Acids & Oxides, Minerals & Gases, Organics & Reagents, Polymers & Plastics) with continuous-typing search, random picker, formatted chemical formulas, and verified bilingual descriptions (e.g., Alcohol/Ethanol, Vinegar Acid/Acetic Acid, Quicksilver/Mercury, Baking Soda, Aqua Regia, Dry Ice, Blue Vitriol, Formalin, PTFE, etc.).
+- **Persistent Element Comparison Selection**: Saves and restores the last two compared elements via `localStorage` (`pt_cmp_a`, `pt_cmp_b`).
+
+### Improved & Fixed
+- **README & SVG Factual Audit and Technical Expansion**: Restored the authentic Periodic Table silhouette with larger typography in Module 1 SVG; corrected Module 3 (118-Element Property Ranking List), Module 4 (962 audited equations), and Module 5 (6 Pro Tools + Titration) illustrations and documentation; expanded mathematical and frontend engineering specifications.
+- **Refined Chemical Reactions & Stoichiometry Layout**: Re-aligned category segmented buttons, search input, and type/scope selectors cleanly across desktop and narrow screens.
+- **Fixed Table 15 Search Focus Ring Clipping**: Added container breathing room and switched `#eqTblSearch` to `focus:ring-inset` so the active focus outline is never clipped.
+
+---
+
 ## [v1.2.0] - 2026-12-03
 
 ### Added & Improved

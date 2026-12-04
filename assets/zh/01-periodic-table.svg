@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760">
-<rect width="1280" height="760" rx="22" fill="#0b1120"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 780" width="1280" height="780">
+<rect width="1280" height="780" rx="22" fill="#0b1120"/>
 <g>
   <rect x="24" y="16" width="1232" height="64" rx="32" fill="#162033" stroke="#283548" stroke-width="1.2"/>
   <g>
@@ -18,8 +18,8 @@
   <text x="90" y="46" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="800" fill="#f8fafc" text-anchor="start">元素周期表</text>
   <rect x="196" y="30" width="48" height="22" rx="11" fill="#3b2f16" stroke="#d97706"/>
   <text x="220" y="46" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="700" fill="#fbbf24" text-anchor="middle">PRO</text>
-  <text x="90" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#94a3b8" text-anchor="start">v1.2.0</text>
-  <rect x="421.0" y="26" width="478" height="44" rx="22" fill="#0f172a" stroke="#1e293b"/><rect x="429.0" y="30" width="96" height="36" rx="18" fill="#2563eb"/><text x="477.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">周期表</text><text x="568.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#94a3b8" text-anchor="middle">搜索</text><text x="654.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#94a3b8" text-anchor="middle">名单</text><text x="745.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#94a3b8" text-anchor="middle">参考表</text><text x="842.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="500" fill="#94a3b8" text-anchor="middle">计算器</text>
+  <text x="90" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#94a3b8" text-anchor="start">v1.3.0</text>
+  <rect x="422.0" y="26" width="496" height="44" rx="22" fill="#0f172a" stroke="#1e293b"/><rect x="430.0" y="30" width="90" height="36" rx="18" fill="#2563eb"/><text x="475.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">周期表</text><text x="561.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="500" fill="#94a3b8" text-anchor="middle">搜索</text><text x="643.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="500" fill="#94a3b8" text-anchor="middle">名单</text><text x="730.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="500" fill="#94a3b8" text-anchor="middle">参考表</text><text x="843.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="500" fill="#94a3b8" text-anchor="middle">计算器与工具</text>
   <circle cx="1180" cy="48" r="18" fill="#1e293b" stroke="#334155"/>
   <circle cx="1180" cy="48" r="7.5" fill="#fbbf24"/>
   <circle cx="1183.5" cy="45.8" r="6.2" fill="#1e293b"/>
@@ -27,215 +27,270 @@
   <circle cx="1224" cy="48" r="5.5" fill="none" stroke="#cbd5e1" stroke-width="2.2"/>
 </g>
 <rect x="24" y="96" width="1232" height="58" rx="18" fill="#162033" stroke="#283548" stroke-width="1.2"/>
-<rect x="40" y="107" width="146" height="36" rx="18" fill="#2563eb"/>
-<text x="113" y="130" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700" fill="#fff" text-anchor="middle">长式表 (IUPAC)</text>
-<rect x="194" y="107" width="118" height="36" rx="18" fill="#0f172a" stroke="#334155"/>
-<text x="253" y="130" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="500" fill="#94a3b8" text-anchor="middle">短式表 (8族)</text>
-<rect x="322" y="107" width="246" height="36" rx="18" fill="#0f172a" stroke="#334155"/>
-<text x="340" y="130" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start">快速定位 (Fe, 铁, 26)...</text>
-<text x="598" y="130" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="700" fill="#cbd5e1" text-anchor="start">温度:</text>
-<rect x="658" y="122" width="190" height="6" rx="3" fill="#334155"/>
-<rect x="658" y="122" width="46" height="6" rx="3" fill="#60a5fa"/>
-<circle cx="704" cy="125" r="8" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/>
-<rect x="866" y="108" width="94" height="34" rx="17" fill="#1d4ed8"/>
-<text x="913" y="130" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">298.0 K</text>
-<rect x="970" y="108" width="126" height="34" rx="17" fill="#1e293b" stroke="#475569"/>
-<text x="1033" y="130" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">室温 (298K)</text>
-<rect x="1106" y="108" width="66" height="34" rx="17" fill="#1e293b"/>
-<text x="1139" y="130" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#94a3b8" text-anchor="middle">1000K</text>
-<rect x="1180" y="108" width="66" height="34" rx="17" fill="#1e293b"/>
-<text x="1213" y="130" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#94a3b8" text-anchor="middle">3000K</text>
-<rect x="24" y="170" width="710" height="566" rx="22" fill="#162033" stroke="#283548" stroke-width="1.2"/>
-<text x="48" y="208" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="800" fill="#f1f5f9" text-anchor="start">118 种元素周期表 · 实时相态与家族高亮</text>
-<rect x="48" y="234" width="102" height="118" rx="14" fill="#1e3a8a" stroke="#60a5fa" stroke-width="1.4"/>
-<text x="58" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#cbd5e1" text-anchor="start">1</text>
-<circle cx="136" cy="252" r="5" fill="#f472b6"/>
-<text x="99.0" y="296" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">H</text>
-<text x="99.0" y="321" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">氢</text>
-<text x="99.0" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">1.008</text>
-<rect x="160" y="234" width="102" height="118" rx="14" fill="#7f1d1d" stroke="#f87171" stroke-width="1.4"/>
-<text x="170" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#cbd5e1" text-anchor="start">3</text>
-<circle cx="248" cy="252" r="5" fill="#38bdf8"/>
-<text x="211.0" y="296" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">Li</text>
-<text x="211.0" y="321" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">锂</text>
-<text x="211.0" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">6.940</text>
-<rect x="272" y="234" width="102" height="118" rx="14" fill="#1e3a8a" stroke="#60a5fa" stroke-width="1.4"/>
-<text x="282" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#cbd5e1" text-anchor="start">6</text>
-<circle cx="360" cy="252" r="5" fill="#38bdf8"/>
-<text x="323.0" y="296" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">C</text>
-<text x="323.0" y="321" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">碳</text>
-<text x="323.0" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">12.01</text>
-<rect x="384" y="234" width="102" height="118" rx="14" fill="#1e3a8a" stroke="#60a5fa" stroke-width="1.4"/>
-<text x="394" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#cbd5e1" text-anchor="start">7</text>
-<circle cx="472" cy="252" r="5" fill="#f472b6"/>
-<text x="435.0" y="296" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">N</text>
-<text x="435.0" y="321" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">氮</text>
-<text x="435.0" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">14.01</text>
-<rect x="496" y="234" width="102" height="118" rx="14" fill="#1e3a8a" stroke="#60a5fa" stroke-width="1.4"/>
-<text x="506" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#cbd5e1" text-anchor="start">8</text>
-<circle cx="584" cy="252" r="5" fill="#f472b6"/>
-<text x="547.0" y="296" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">O</text>
-<text x="547.0" y="321" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">氧</text>
-<text x="547.0" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">16.00</text>
-<rect x="608" y="234" width="102" height="118" rx="14" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.4"/>
-<text x="618" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#cbd5e1" text-anchor="start">2</text>
-<circle cx="696" cy="252" r="5" fill="#f472b6"/>
-<text x="659.0" y="296" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">He</text>
-<text x="659.0" y="321" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">氦</text>
-<text x="659.0" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">4.003</text>
-<rect x="48" y="364" width="102" height="118" rx="14" fill="#7f1d1d" stroke="#f87171" stroke-width="1.4"/>
-<text x="58" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#cbd5e1" text-anchor="start">11</text>
-<circle cx="136" cy="382" r="5" fill="#38bdf8"/>
-<text x="99.0" y="426" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">Na</text>
-<text x="99.0" y="451" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">钠</text>
-<text x="99.0" y="471" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">22.99</text>
-<rect x="160" y="364" width="102" height="118" rx="14" fill="#7c2d12" stroke="#fb923c" stroke-width="1.4"/>
-<text x="170" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#cbd5e1" text-anchor="start">12</text>
-<circle cx="248" cy="382" r="5" fill="#38bdf8"/>
-<text x="211.0" y="426" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">Mg</text>
-<text x="211.0" y="451" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">镁</text>
-<text x="211.0" y="471" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">24.31</text>
-<rect x="272" y="364" width="102" height="118" rx="14" fill="#14532d" stroke="#4ade80" stroke-width="1.4"/>
-<text x="282" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#cbd5e1" text-anchor="start">13</text>
-<circle cx="360" cy="382" r="5" fill="#38bdf8"/>
-<text x="323.0" y="426" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">Al</text>
-<text x="323.0" y="451" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">铝</text>
-<text x="323.0" y="471" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">26.98</text>
-<rect x="384" y="364" width="102" height="118" rx="14" fill="#115e59" stroke="#2dd4bf" stroke-width="1.4"/>
-<text x="394" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#cbd5e1" text-anchor="start">14</text>
-<circle cx="472" cy="382" r="5" fill="#38bdf8"/>
-<text x="435.0" y="426" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">Si</text>
-<text x="435.0" y="451" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">硅</text>
-<text x="435.0" y="471" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">28.09</text>
-<rect x="496" y="364" width="102" height="118" rx="14" fill="#312e81" stroke="#818cf8" stroke-width="1.4"/>
-<text x="506" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#cbd5e1" text-anchor="start">17</text>
-<circle cx="584" cy="382" r="5" fill="#f472b6"/>
-<text x="547.0" y="426" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">Cl</text>
-<text x="547.0" y="451" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">氯</text>
-<text x="547.0" y="471" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">35.45</text>
-<rect x="608" y="364" width="102" height="118" rx="14" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.4"/>
-<text x="618" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#cbd5e1" text-anchor="start">18</text>
-<circle cx="696" cy="382" r="5" fill="#f472b6"/>
-<text x="659.0" y="426" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">Ar</text>
-<text x="659.0" y="451" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">氩</text>
-<text x="659.0" y="471" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">39.95</text>
-<rect x="48" y="494" width="102" height="118" rx="14" fill="#7f1d1d" stroke="#f87171" stroke-width="1.4"/>
-<text x="58" y="517" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#cbd5e1" text-anchor="start">19</text>
-<circle cx="136" cy="512" r="5" fill="#38bdf8"/>
-<text x="99.0" y="556" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">K</text>
-<text x="99.0" y="581" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">钾</text>
-<text x="99.0" y="601" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">39.10</text>
-<rect x="160" y="494" width="102" height="118" rx="14" fill="#7c2d12" stroke="#fb923c" stroke-width="1.4"/>
-<text x="170" y="517" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#cbd5e1" text-anchor="start">20</text>
-<circle cx="248" cy="512" r="5" fill="#38bdf8"/>
-<text x="211.0" y="556" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">Ca</text>
-<text x="211.0" y="581" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">钙</text>
-<text x="211.0" y="601" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">40.08</text>
-<rect x="272" y="494" width="102" height="118" rx="14" fill="#92400e" stroke="#ffffff" stroke-width="2.6"/>
-<text x="282" y="517" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#cbd5e1" text-anchor="start">26</text>
-<circle cx="360" cy="512" r="5" fill="#38bdf8"/>
-<text x="323.0" y="556" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">Fe</text>
-<text x="323.0" y="581" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">铁</text>
-<text x="323.0" y="601" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">55.85</text>
-<rect x="384" y="494" width="102" height="118" rx="14" fill="#713f12" stroke="#facc15" stroke-width="1.4"/>
-<text x="394" y="517" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#cbd5e1" text-anchor="start">29</text>
-<circle cx="472" cy="512" r="5" fill="#38bdf8"/>
-<text x="435.0" y="556" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">Cu</text>
-<text x="435.0" y="581" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">铜</text>
-<text x="435.0" y="601" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">63.55</text>
-<rect x="496" y="494" width="102" height="118" rx="14" fill="#312e81" stroke="#818cf8" stroke-width="1.4"/>
-<text x="506" y="517" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#cbd5e1" text-anchor="start">35</text>
-<circle cx="584" cy="512" r="5" fill="#4ade80"/>
-<text x="547.0" y="556" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">Br</text>
-<text x="547.0" y="581" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">溴</text>
-<text x="547.0" y="601" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">79.90</text>
-<rect x="608" y="494" width="102" height="118" rx="14" fill="#713f12" stroke="#facc15" stroke-width="1.4"/>
-<text x="618" y="517" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#cbd5e1" text-anchor="start">79</text>
-<circle cx="696" cy="512" r="5" fill="#38bdf8"/>
-<text x="659.0" y="556" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">Au</text>
-<text x="659.0" y="581" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">金</text>
-<text x="659.0" y="601" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="middle">197.0</text>
-<rect x="48" y="636" width="662" height="78" rx="14" fill="#0f172a" stroke="#1e293b"/>
-<circle cx="76" cy="664" r="6" fill="#38bdf8"/>
-<text x="90" y="670" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="600" fill="#e2e8f0" text-anchor="start">固态</text>
-<circle cx="231" cy="664" r="6" fill="#4ade80"/>
-<text x="245" y="670" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="600" fill="#e2e8f0" text-anchor="start">液态</text>
-<circle cx="386" cy="664" r="6" fill="#f472b6"/>
-<text x="400" y="670" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="600" fill="#e2e8f0" text-anchor="start">气态</text>
-<circle cx="541" cy="664" r="6" fill="#64748b"/>
-<text x="555" y="670" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="600" fill="#e2e8f0" text-anchor="start">未知</text>
-<text x="68" y="700" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="400" fill="#94a3b8" text-anchor="start">含完整 57–71 镧系与 89–103 锕系 · 简/繁/英三语切换</text>
-<rect x="754" y="170" width="502" height="566" rx="22" fill="#162033" stroke="#fbbf24" stroke-width="1.8"/>
-<text x="780" y="210" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="24" font-weight="800" fill="#fef3c7" text-anchor="start">26 · Fe · 铁</text>
-<rect x="1096" y="186" width="138" height="36" rx="18" fill="#2563eb"/>
-<text x="1165" y="209" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">导出高清 PNG</text>
-<text x="780" y="240" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="500" fill="#94a3b8" text-anchor="start">过渡金属 · 55.845 u · [Ar] 3d<tspan font-size="10.4" dy="-4.3">6</tspan><tspan dy="4.3">&#8203;</tspan> 4s<tspan font-size="10.4" dy="-4.3">2</tspan><tspan dy="4.3">&#8203;</tspan></text>
-<rect x="780" y="258" width="212" height="214" rx="16" fill="#0b1120" stroke="#1e293b"/>
-<circle cx="886" cy="354" r="28" fill="none" stroke="#334155" stroke-width="1.3"/>
-<circle cx="886.0" cy="326.0" r="3.6" fill="#38bdf8"/>
-<circle cx="886.0" cy="382.0" r="3.6" fill="#38bdf8"/>
-<circle cx="886" cy="354" r="48" fill="none" stroke="#334155" stroke-width="1.3"/>
-<circle cx="886.0" cy="306.0" r="3.6" fill="#38bdf8"/>
-<circle cx="919.9" cy="320.1" r="3.6" fill="#38bdf8"/>
-<circle cx="934.0" cy="354.0" r="3.6" fill="#38bdf8"/>
-<circle cx="919.9" cy="387.9" r="3.6" fill="#38bdf8"/>
-<circle cx="886.0" cy="402.0" r="3.6" fill="#38bdf8"/>
-<circle cx="852.1" cy="387.9" r="3.6" fill="#38bdf8"/>
-<circle cx="838.0" cy="354.0" r="3.6" fill="#38bdf8"/>
-<circle cx="852.1" cy="320.1" r="3.6" fill="#38bdf8"/>
-<circle cx="886" cy="354" r="68" fill="none" stroke="#334155" stroke-width="1.3"/>
-<circle cx="886.0" cy="286.0" r="3.6" fill="#38bdf8"/>
-<circle cx="915.5" cy="292.7" r="3.6" fill="#38bdf8"/>
-<circle cx="939.2" cy="311.6" r="3.6" fill="#38bdf8"/>
-<circle cx="952.3" cy="338.9" r="3.6" fill="#38bdf8"/>
-<circle cx="952.3" cy="369.1" r="3.6" fill="#38bdf8"/>
-<circle cx="939.2" cy="396.4" r="3.6" fill="#38bdf8"/>
-<circle cx="915.5" cy="415.3" r="3.6" fill="#38bdf8"/>
-<circle cx="886.0" cy="422.0" r="3.6" fill="#38bdf8"/>
-<circle cx="856.5" cy="415.3" r="3.6" fill="#38bdf8"/>
-<circle cx="832.8" cy="396.4" r="3.6" fill="#38bdf8"/>
-<circle cx="819.7" cy="369.1" r="3.6" fill="#38bdf8"/>
-<circle cx="819.7" cy="338.9" r="3.6" fill="#38bdf8"/>
-<circle cx="832.8" cy="311.6" r="3.6" fill="#38bdf8"/>
-<circle cx="856.5" cy="292.7" r="3.6" fill="#38bdf8"/>
-<circle cx="886" cy="354" r="84" fill="none" stroke="#334155" stroke-width="1.3"/>
-<circle cx="886.0" cy="270.0" r="3.6" fill="#38bdf8"/>
-<circle cx="886.0" cy="438.0" r="3.6" fill="#38bdf8"/>
-<circle cx="886" cy="354" r="16" fill="#d97706"/>
-<text x="886" y="359.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="800" fill="#fff" text-anchor="middle">Fe</text>
-<text x="886" y="460" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#94a3b8" text-anchor="middle">旋转玻尔电子壳层</text>
-<rect x="1008" y="258" width="226" height="214" rx="16" fill="#0f172a" stroke="#1e293b"/>
-<text x="1024" y="292" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8" text-anchor="start">晶体结构</text>
-<text x="1218" y="292" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700" fill="#f8fafc" text-anchor="end">体心立方</text>
-<text x="1024" y="330" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8" text-anchor="start">磁学性质</text>
-<text x="1218" y="330" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700" fill="#f8fafc" text-anchor="end">铁磁性</text>
-<text x="1024" y="368" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8" text-anchor="start">电负性</text>
-<text x="1218" y="368" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700" fill="#f8fafc" text-anchor="end">1.83</text>
-<text x="1024" y="406" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8" text-anchor="start">熔点</text>
-<text x="1218" y="406" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700" fill="#f8fafc" text-anchor="end">1811 K</text>
-<text x="1024" y="444" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8" text-anchor="start">密度</text>
-<text x="1218" y="444" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700" fill="#f8fafc" text-anchor="end">7.87 g/cm<tspan font-size="10.4" dy="-4.3">3</tspan><tspan dy="4.3">&#8203;</tspan></text>
-<text x="780" y="506" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="700" fill="#cbd5e1" text-anchor="start">可见光发射光谱 (380–750 nm · 点击看大图)</text>
-<rect x="780" y="518" width="454" height="72" rx="12" fill="#050811" stroke="#334155"/>
-<line x1="816" y1="552" x2="816" y2="580" stroke="#6366f1" stroke-width="3.2" stroke-linecap="round"/>
-<line x1="852" y1="534" x2="852" y2="580" stroke="#3b82f6" stroke-width="3.2" stroke-linecap="round"/>
-<line x1="886" y1="524" x2="886" y2="580" stroke="#2563eb" stroke-width="3.2" stroke-linecap="round"/>
-<line x1="930" y1="544" x2="930" y2="580" stroke="#06b6d4" stroke-width="3.2" stroke-linecap="round"/>
-<line x1="972" y1="528" x2="972" y2="580" stroke="#10b981" stroke-width="3.2" stroke-linecap="round"/>
-<line x1="1022" y1="540" x2="1022" y2="580" stroke="#22c55e" stroke-width="3.2" stroke-linecap="round"/>
-<line x1="1070" y1="550" x2="1070" y2="580" stroke="#84cc16" stroke-width="3.2" stroke-linecap="round"/>
-<line x1="1118" y1="532" x2="1118" y2="580" stroke="#eab308" stroke-width="3.2" stroke-linecap="round"/>
-<line x1="1166" y1="526" x2="1166" y2="580" stroke="#f97316" stroke-width="3.2" stroke-linecap="round"/>
-<line x1="1204" y1="542" x2="1204" y2="580" stroke="#ef4444" stroke-width="3.2" stroke-linecap="round"/>
-<rect x="782.0" y="582" width="64.3" height="6" rx="2" fill="#6d28d9"/>
-<rect x="846.3" y="582" width="64.3" height="6" rx="2" fill="#3b82f6"/>
-<rect x="910.6" y="582" width="64.3" height="6" rx="2" fill="#06b6d4"/>
-<rect x="974.9" y="582" width="64.3" height="6" rx="2" fill="#10b981"/>
-<rect x="1039.1" y="582" width="64.3" height="6" rx="2" fill="#eab308"/>
-<rect x="1103.4" y="582" width="64.3" height="6" rx="2" fill="#f97316"/>
-<rect x="1167.7" y="582" width="64.3" height="6" rx="2" fill="#dc2626"/>
-<rect x="780" y="608" width="454" height="106" rx="14" fill="#0f172a" stroke="#334155"/>
-<text x="798" y="638" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="700" fill="#93c5fd" text-anchor="start">个人笔记（自动保存 · 导出 PNG 自动包含）</text>
-<text x="798" y="670" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• Fe<tspan font-size="10.4" dy="-4.3">2+</tspan><tspan dy="4.3">&#8203;</tspan> 浅绿色，氧化为 Fe<tspan font-size="10.4" dy="-4.3">3+</tspan><tspan dy="4.3">&#8203;</tspan> 遇 KSCN 变血红</text>
-<text x="798" y="698" font-family="'Times New Roman', Georgia, 'Noto Serif CJK SC', serif" font-size="15" font-weight="700" fill="#cbd5e1" text-anchor="start">• Fe<tspan font-size="10.8" dy="3.6">2</tspan><tspan dy="-3.6">&#8203;</tspan>O<tspan font-size="10.8" dy="3.6">3</tspan><tspan dy="-3.6">&#8203;</tspan> + 3CO → 2Fe + 3CO<tspan font-size="10.8" dy="3.6">2</tspan><tspan dy="-3.6">&#8203;</tspan> (高温)</text>
+<rect x="40" y="107" width="144" height="36" rx="18" fill="#2563eb"/>
+<text x="112" y="130" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700" fill="#fff" text-anchor="middle">长式表 (IUPAC)</text>
+<rect x="192" y="107" width="116" height="36" rx="18" fill="#0f172a" stroke="#334155"/>
+<text x="250" y="130" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="500" fill="#94a3b8" text-anchor="middle">短式表 (8族)</text>
+<rect x="316" y="107" width="234" height="36" rx="18" fill="#0f172a" stroke="#334155"/>
+<text x="334" y="130" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start">快速定位 (Fe, 铁, 26)...</text>
+<text x="576" y="130" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="700" fill="#cbd5e1" text-anchor="start">温度:</text>
+<rect x="634" y="122" width="196" height="6" rx="3" fill="#334155"/>
+<rect x="634" y="122" width="46" height="6" rx="3" fill="#60a5fa"/>
+<circle cx="680" cy="125" r="8" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="846" y="108" width="96" height="34" rx="17" fill="#1d4ed8"/>
+<text x="894" y="130" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">298.0 K</text>
+<rect x="952" y="108" width="128" height="34" rx="17" fill="#1e293b" stroke="#475569"/>
+<text x="1016" y="130" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0" text-anchor="middle">室温 (298K)</text>
+<rect x="1090" y="108" width="72" height="34" rx="17" fill="#1e293b"/>
+<text x="1126" y="130" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#94a3b8" text-anchor="middle">1000K</text>
+<rect x="1170" y="108" width="72" height="34" rx="17" fill="#1e293b"/>
+<text x="1206" y="130" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#94a3b8" text-anchor="middle">3000K</text>
+<rect x="24" y="170" width="738" height="586" rx="22" fill="#162033" stroke="#283548" stroke-width="1.2"/>
+<text x="46" y="206" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="800" fill="#f1f5f9" text-anchor="start">118 种元素交互式周期表（实时相态与家族高亮）</text>
+<rect x="46" y="222" width="166" height="28" rx="14" fill="#0f172a" stroke="#ef4444"/>
+<circle cx="62" cy="236" r="4.5" fill="#ef4444"/>
+<text x="74" y="241" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="start">碱金属</text>
+<rect x="222" y="222" width="166" height="28" rx="14" fill="#0f172a" stroke="#f97316"/>
+<circle cx="238" cy="236" r="4.5" fill="#f97316"/>
+<text x="250" y="241" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="start">碱土金属</text>
+<rect x="398" y="222" width="166" height="28" rx="14" fill="#0f172a" stroke="#eab308"/>
+<circle cx="414" cy="236" r="4.5" fill="#eab308"/>
+<text x="426" y="241" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="start">过渡金属</text>
+<rect x="574" y="222" width="166" height="28" rx="14" fill="#0f172a" stroke="#22c55e"/>
+<circle cx="590" cy="236" r="4.5" fill="#22c55e"/>
+<text x="602" y="241" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="start">过渡后金属</text>
+<rect x="46" y="256" width="166" height="28" rx="14" fill="#0f172a" stroke="#14b8a6"/>
+<circle cx="62" cy="270" r="4.5" fill="#14b8a6"/>
+<text x="74" y="275" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="start">准金属</text>
+<rect x="222" y="256" width="166" height="28" rx="14" fill="#0f172a" stroke="#3b82f6"/>
+<circle cx="238" cy="270" r="4.5" fill="#3b82f6"/>
+<text x="250" y="275" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="start">非金属</text>
+<rect x="398" y="256" width="166" height="28" rx="14" fill="#0f172a" stroke="#6366f1"/>
+<circle cx="414" cy="270" r="4.5" fill="#6366f1"/>
+<text x="426" y="275" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="start">卤素</text>
+<rect x="574" y="256" width="166" height="28" rx="14" fill="#0f172a" stroke="#a855f7"/>
+<circle cx="590" cy="270" r="4.5" fill="#a855f7"/>
+<text x="602" y="275" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="start">稀有气体</text>
+<rect x="46" y="300" width="64" height="86" rx="12" fill="#1e3a8a" stroke="#60a5fa" stroke-width="1.2"/>
+<text x="53" y="318" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">1</text>
+<circle cx="100" cy="314" r="4.2" fill="#f472b6"/>
+<text x="78.0" y="352" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">H</text>
+<text x="78.0" y="375" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">氢</text>
+<rect x="676" y="300" width="64" height="86" rx="12" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.2"/>
+<text x="683" y="318" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">2</text>
+<circle cx="730" cy="314" r="4.2" fill="#f472b6"/>
+<text x="708.0" y="352" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">He</text>
+<text x="708.0" y="375" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">氦</text>
+<rect x="46" y="394" width="64" height="86" rx="12" fill="#7f1d1d" stroke="#f87171" stroke-width="1.2"/>
+<text x="53" y="412" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">3</text>
+<circle cx="100" cy="408" r="4.2" fill="#38bdf8"/>
+<text x="78.0" y="446" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Li</text>
+<text x="78.0" y="469" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">锂</text>
+<rect x="116" y="394" width="64" height="86" rx="12" fill="#7c2d12" stroke="#fb923c" stroke-width="1.2"/>
+<text x="123" y="412" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">4</text>
+<circle cx="170" cy="408" r="4.2" fill="#38bdf8"/>
+<text x="148.0" y="446" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Be</text>
+<text x="148.0" y="469" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">铍</text>
+<rect x="326" y="394" width="64" height="86" rx="12" fill="#115e59" stroke="#2dd4bf" stroke-width="1.2"/>
+<text x="333" y="412" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">5</text>
+<circle cx="380" cy="408" r="4.2" fill="#38bdf8"/>
+<text x="358.0" y="446" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">B</text>
+<text x="358.0" y="469" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">硼</text>
+<rect x="396" y="394" width="64" height="86" rx="12" fill="#1e3a8a" stroke="#60a5fa" stroke-width="1.2"/>
+<text x="403" y="412" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">6</text>
+<circle cx="450" cy="408" r="4.2" fill="#38bdf8"/>
+<text x="428.0" y="446" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">C</text>
+<text x="428.0" y="469" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">碳</text>
+<rect x="466" y="394" width="64" height="86" rx="12" fill="#1e3a8a" stroke="#60a5fa" stroke-width="1.2"/>
+<text x="473" y="412" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">7</text>
+<circle cx="520" cy="408" r="4.2" fill="#f472b6"/>
+<text x="498.0" y="446" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">N</text>
+<text x="498.0" y="469" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">氮</text>
+<rect x="536" y="394" width="64" height="86" rx="12" fill="#1e3a8a" stroke="#60a5fa" stroke-width="1.2"/>
+<text x="543" y="412" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">8</text>
+<circle cx="590" cy="408" r="4.2" fill="#f472b6"/>
+<text x="568.0" y="446" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">O</text>
+<text x="568.0" y="469" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">氧</text>
+<rect x="606" y="394" width="64" height="86" rx="12" fill="#312e81" stroke="#818cf8" stroke-width="1.2"/>
+<text x="613" y="412" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">9</text>
+<circle cx="660" cy="408" r="4.2" fill="#f472b6"/>
+<text x="638.0" y="446" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">F</text>
+<text x="638.0" y="469" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">氟</text>
+<rect x="676" y="394" width="64" height="86" rx="12" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.2"/>
+<text x="683" y="412" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">10</text>
+<circle cx="730" cy="408" r="4.2" fill="#f472b6"/>
+<text x="708.0" y="446" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Ne</text>
+<text x="708.0" y="469" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">氖</text>
+<rect x="46" y="488" width="64" height="86" rx="12" fill="#7f1d1d" stroke="#f87171" stroke-width="1.2"/>
+<text x="53" y="506" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">11</text>
+<circle cx="100" cy="502" r="4.2" fill="#38bdf8"/>
+<text x="78.0" y="540" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Na</text>
+<text x="78.0" y="563" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">钠</text>
+<rect x="116" y="488" width="64" height="86" rx="12" fill="#7c2d12" stroke="#fb923c" stroke-width="1.2"/>
+<text x="123" y="506" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">12</text>
+<circle cx="170" cy="502" r="4.2" fill="#38bdf8"/>
+<text x="148.0" y="540" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Mg</text>
+<text x="148.0" y="563" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">镁</text>
+<rect x="326" y="488" width="64" height="86" rx="12" fill="#14532d" stroke="#4ade80" stroke-width="1.2"/>
+<text x="333" y="506" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">13</text>
+<circle cx="380" cy="502" r="4.2" fill="#38bdf8"/>
+<text x="358.0" y="540" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Al</text>
+<text x="358.0" y="563" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">铝</text>
+<rect x="396" y="488" width="64" height="86" rx="12" fill="#115e59" stroke="#2dd4bf" stroke-width="1.2"/>
+<text x="403" y="506" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">14</text>
+<circle cx="450" cy="502" r="4.2" fill="#38bdf8"/>
+<text x="428.0" y="540" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Si</text>
+<text x="428.0" y="563" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">硅</text>
+<rect x="466" y="488" width="64" height="86" rx="12" fill="#1e3a8a" stroke="#60a5fa" stroke-width="1.2"/>
+<text x="473" y="506" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">15</text>
+<circle cx="520" cy="502" r="4.2" fill="#38bdf8"/>
+<text x="498.0" y="540" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">P</text>
+<text x="498.0" y="563" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">磷</text>
+<rect x="536" y="488" width="64" height="86" rx="12" fill="#1e3a8a" stroke="#60a5fa" stroke-width="1.2"/>
+<text x="543" y="506" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">16</text>
+<circle cx="590" cy="502" r="4.2" fill="#38bdf8"/>
+<text x="568.0" y="540" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">S</text>
+<text x="568.0" y="563" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">硫</text>
+<rect x="606" y="488" width="64" height="86" rx="12" fill="#312e81" stroke="#818cf8" stroke-width="1.2"/>
+<text x="613" y="506" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">17</text>
+<circle cx="660" cy="502" r="4.2" fill="#f472b6"/>
+<text x="638.0" y="540" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Cl</text>
+<text x="638.0" y="563" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">氯</text>
+<rect x="676" y="488" width="64" height="86" rx="12" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.2"/>
+<text x="683" y="506" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">18</text>
+<circle cx="730" cy="502" r="4.2" fill="#f472b6"/>
+<text x="708.0" y="540" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Ar</text>
+<text x="708.0" y="563" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">氩</text>
+<rect x="46" y="582" width="64" height="86" rx="12" fill="#7f1d1d" stroke="#f87171" stroke-width="1.2"/>
+<text x="53" y="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">19</text>
+<circle cx="100" cy="596" r="4.2" fill="#38bdf8"/>
+<text x="78.0" y="634" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">K</text>
+<text x="78.0" y="657" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">钾</text>
+<rect x="116" y="582" width="64" height="86" rx="12" fill="#7c2d12" stroke="#fb923c" stroke-width="1.2"/>
+<text x="123" y="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">20</text>
+<circle cx="170" cy="596" r="4.2" fill="#38bdf8"/>
+<text x="148.0" y="634" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Ca</text>
+<text x="148.0" y="657" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">钙</text>
+<rect x="186" y="582" width="64" height="86" rx="12" fill="#713f12" stroke="#facc15" stroke-width="1.2"/>
+<text x="193" y="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">24</text>
+<circle cx="240" cy="596" r="4.2" fill="#38bdf8"/>
+<text x="218.0" y="634" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Cr</text>
+<text x="218.0" y="657" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">铬</text>
+<rect x="256" y="582" width="64" height="86" rx="12" fill="#713f12" stroke="#facc15" stroke-width="1.2"/>
+<text x="263" y="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">25</text>
+<circle cx="310" cy="596" r="4.2" fill="#38bdf8"/>
+<text x="288.0" y="634" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Mn</text>
+<text x="288.0" y="657" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">锰</text>
+<rect x="326" y="582" width="64" height="86" rx="12" fill="#92400e" stroke="#ffffff" stroke-width="2.6"/>
+<text x="333" y="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">26</text>
+<circle cx="380" cy="596" r="4.2" fill="#38bdf8"/>
+<text x="358.0" y="634" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Fe</text>
+<text x="358.0" y="657" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">铁</text>
+<rect x="396" y="582" width="64" height="86" rx="12" fill="#713f12" stroke="#facc15" stroke-width="1.2"/>
+<text x="403" y="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">29</text>
+<circle cx="450" cy="596" r="4.2" fill="#38bdf8"/>
+<text x="428.0" y="634" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Cu</text>
+<text x="428.0" y="657" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">铜</text>
+<rect x="466" y="582" width="64" height="86" rx="12" fill="#713f12" stroke="#facc15" stroke-width="1.2"/>
+<text x="473" y="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">30</text>
+<circle cx="520" cy="596" r="4.2" fill="#38bdf8"/>
+<text x="498.0" y="634" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Zn</text>
+<text x="498.0" y="657" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">锌</text>
+<rect x="536" y="582" width="64" height="86" rx="12" fill="#312e81" stroke="#818cf8" stroke-width="1.2"/>
+<text x="543" y="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">35</text>
+<circle cx="590" cy="596" r="4.2" fill="#4ade80"/>
+<text x="568.0" y="634" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Br</text>
+<text x="568.0" y="657" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">溴</text>
+<rect x="606" y="582" width="64" height="86" rx="12" fill="#713f12" stroke="#facc15" stroke-width="1.2"/>
+<text x="613" y="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">79</text>
+<circle cx="660" cy="596" r="4.2" fill="#38bdf8"/>
+<text x="638.0" y="634" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Au</text>
+<text x="638.0" y="657" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">金</text>
+<rect x="676" y="582" width="64" height="86" rx="12" fill="#713f12" stroke="#facc15" stroke-width="1.2"/>
+<text x="683" y="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1" text-anchor="start">80</text>
+<circle cx="730" cy="596" r="4.2" fill="#4ade80"/>
+<text x="708.0" y="634" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Hg</text>
+<text x="708.0" y="657" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#e2e8f0" text-anchor="middle">汞</text>
+<rect x="46" y="680" width="694" height="58" rx="14" fill="#0f172a" stroke="#1e293b"/>
+<circle cx="70" cy="709" r="5.5" fill="#38bdf8"/>
+<text x="83" y="715" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="600" fill="#e2e8f0" text-anchor="start">固态</text>
+<circle cx="238" cy="709" r="5.5" fill="#4ade80"/>
+<text x="251" y="715" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="600" fill="#e2e8f0" text-anchor="start">液态 (Br,Hg)</text>
+<circle cx="406" cy="709" r="5.5" fill="#f472b6"/>
+<text x="419" y="715" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="600" fill="#e2e8f0" text-anchor="start">气态 (H,N,O)</text>
+<circle cx="574" cy="709" r="5.5" fill="#64748b"/>
+<text x="587" y="715" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="600" fill="#e2e8f0" text-anchor="start">未知</text>
+<rect x="780" y="170" width="476" height="586" rx="22" fill="#162033" stroke="#fbbf24" stroke-width="1.8"/>
+<text x="804" y="210" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="23" font-weight="800" fill="#fef3c7" text-anchor="start">26 · Fe · 铁</text>
+<rect x="1102" y="186" width="132" height="36" rx="18" fill="#2563eb"/>
+<text x="1168" y="209" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">导出高清 PNG</text>
+<text x="804" y="240" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="500" fill="#94a3b8" text-anchor="start">过渡金属 · 55.845 u · [Ar] 3d<tspan font-size="10.4" dy="-4.3">6</tspan><tspan dy="4.3">&#8203;</tspan> 4s<tspan font-size="10.4" dy="-4.3">2</tspan><tspan dy="4.3">&#8203;</tspan></text>
+<rect x="804" y="258" width="204" height="220" rx="16" fill="#0b1120" stroke="#1e293b"/>
+<circle cx="906" cy="354" r="28" fill="none" stroke="#334155" stroke-width="1.3"/>
+<circle cx="906.0" cy="326.0" r="3.5" fill="#38bdf8"/>
+<circle cx="906.0" cy="382.0" r="3.5" fill="#38bdf8"/>
+<circle cx="906" cy="354" r="48" fill="none" stroke="#334155" stroke-width="1.3"/>
+<circle cx="906.0" cy="306.0" r="3.5" fill="#38bdf8"/>
+<circle cx="939.9" cy="320.1" r="3.5" fill="#38bdf8"/>
+<circle cx="954.0" cy="354.0" r="3.5" fill="#38bdf8"/>
+<circle cx="939.9" cy="387.9" r="3.5" fill="#38bdf8"/>
+<circle cx="906.0" cy="402.0" r="3.5" fill="#38bdf8"/>
+<circle cx="872.1" cy="387.9" r="3.5" fill="#38bdf8"/>
+<circle cx="858.0" cy="354.0" r="3.5" fill="#38bdf8"/>
+<circle cx="872.1" cy="320.1" r="3.5" fill="#38bdf8"/>
+<circle cx="906" cy="354" r="66" fill="none" stroke="#334155" stroke-width="1.3"/>
+<circle cx="906.0" cy="288.0" r="3.5" fill="#38bdf8"/>
+<circle cx="934.6" cy="294.5" r="3.5" fill="#38bdf8"/>
+<circle cx="957.6" cy="312.8" r="3.5" fill="#38bdf8"/>
+<circle cx="970.3" cy="339.3" r="3.5" fill="#38bdf8"/>
+<circle cx="970.3" cy="368.7" r="3.5" fill="#38bdf8"/>
+<circle cx="957.6" cy="395.2" r="3.5" fill="#38bdf8"/>
+<circle cx="934.6" cy="413.5" r="3.5" fill="#38bdf8"/>
+<circle cx="906.0" cy="420.0" r="3.5" fill="#38bdf8"/>
+<circle cx="877.4" cy="413.5" r="3.5" fill="#38bdf8"/>
+<circle cx="854.4" cy="395.2" r="3.5" fill="#38bdf8"/>
+<circle cx="841.7" cy="368.7" r="3.5" fill="#38bdf8"/>
+<circle cx="841.7" cy="339.3" r="3.5" fill="#38bdf8"/>
+<circle cx="854.4" cy="312.8" r="3.5" fill="#38bdf8"/>
+<circle cx="877.4" cy="294.5" r="3.5" fill="#38bdf8"/>
+<circle cx="906" cy="354" r="82" fill="none" stroke="#334155" stroke-width="1.3"/>
+<circle cx="906.0" cy="272.0" r="3.5" fill="#38bdf8"/>
+<circle cx="906.0" cy="436.0" r="3.5" fill="#38bdf8"/>
+<circle cx="906" cy="354" r="16" fill="#d97706"/>
+<text x="906" y="359.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="800" fill="#fff" text-anchor="middle">Fe</text>
+<text x="906" y="464" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="500" fill="#94a3b8" text-anchor="middle">旋转玻尔电子壳层</text>
+<rect x="1022" y="258" width="212" height="220" rx="16" fill="#0f172a" stroke="#1e293b"/>
+<text x="1036" y="294" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8" text-anchor="start">晶体结构</text>
+<text x="1220" y="294" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700" fill="#f8fafc" text-anchor="end">体心立方</text>
+<text x="1036" y="333" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8" text-anchor="start">磁学性质</text>
+<text x="1220" y="333" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700" fill="#f8fafc" text-anchor="end">铁磁性</text>
+<text x="1036" y="372" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8" text-anchor="start">电负性</text>
+<text x="1220" y="372" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700" fill="#f8fafc" text-anchor="end">1.83</text>
+<text x="1036" y="411" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8" text-anchor="start">熔点</text>
+<text x="1220" y="411" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700" fill="#f8fafc" text-anchor="end">1811 K</text>
+<text x="1036" y="450" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8" text-anchor="start">密度</text>
+<text x="1220" y="450" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700" fill="#f8fafc" text-anchor="end">7.87 g/cm<tspan font-size="10.4" dy="-4.3">3</tspan><tspan dy="4.3">&#8203;</tspan></text>
+<text x="804" y="514" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="700" fill="#cbd5e1" text-anchor="start">可见光发射光谱 (380–750 nm · 点击看大图)</text>
+<rect x="804" y="528" width="430" height="72" rx="12" fill="#050811" stroke="#334155"/>
+<line x1="836" y1="562" x2="836" y2="590" stroke="#6366f1" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="872" y1="544" x2="872" y2="590" stroke="#3b82f6" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="906" y1="534" x2="906" y2="590" stroke="#2563eb" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="948" y1="554" x2="948" y2="590" stroke="#06b6d4" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="988" y1="538" x2="988" y2="590" stroke="#10b981" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="1036" y1="550" x2="1036" y2="590" stroke="#22c55e" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="1082" y1="560" x2="1082" y2="590" stroke="#84cc16" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="1126" y1="542" x2="1126" y2="590" stroke="#eab308" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="1172" y1="536" x2="1172" y2="590" stroke="#f97316" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="1206" y1="552" x2="1206" y2="590" stroke="#ef4444" stroke-width="3.2" stroke-linecap="round"/>
+<rect x="806.0" y="592" width="60.9" height="6" rx="2" fill="#6d28d9"/>
+<rect x="866.9" y="592" width="60.9" height="6" rx="2" fill="#3b82f6"/>
+<rect x="927.7" y="592" width="60.9" height="6" rx="2" fill="#06b6d4"/>
+<rect x="988.6" y="592" width="60.9" height="6" rx="2" fill="#10b981"/>
+<rect x="1049.4" y="592" width="60.9" height="6" rx="2" fill="#eab308"/>
+<rect x="1110.3" y="592" width="60.9" height="6" rx="2" fill="#f97316"/>
+<rect x="1171.1" y="592" width="60.9" height="6" rx="2" fill="#dc2626"/>
+<rect x="804" y="618" width="430" height="120" rx="14" fill="#0f172a" stroke="#334155"/>
+<text x="822" y="650" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="700" fill="#93c5fd" text-anchor="start">个人笔记（自动保存 · 导出 PNG 自动包含）</text>
+<text x="822" y="686" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="400" fill="#e2e8f0" text-anchor="start">• Fe<tspan font-size="10.4" dy="-4.3">2+</tspan><tspan dy="4.3">&#8203;</tspan> 浅绿色，氧化为 Fe<tspan font-size="10.4" dy="-4.3">3+</tspan><tspan dy="4.3">&#8203;</tspan> 遇 KSCN 变血红</text>
+<text x="822" y="718" font-family="'Times New Roman', Georgia, 'Noto Serif CJK SC', serif" font-size="15" font-weight="700" fill="#cbd5e1" text-anchor="start">• Fe<tspan font-size="10.8" dy="3.6">2</tspan><tspan dy="-3.6">&#8203;</tspan>O<tspan font-size="10.8" dy="3.6">3</tspan><tspan dy="-3.6">&#8203;</tspan> + 3CO → 2Fe + 3CO<tspan font-size="10.8" dy="3.6">2</tspan><tspan dy="-3.6">&#8203;</tspan> (高温)</text>
 </svg>

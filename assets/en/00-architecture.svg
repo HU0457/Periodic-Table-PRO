@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="1280" height="560">
 <rect width="1280" height="560" rx="22" fill="#0b1120"/>
-<text x="640" y="52" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="26" font-weight="800" fill="#f8fafc" text-anchor="middle">Periodic Table PRO v1.2.0 — Single-File 4-Layer Architecture</text>
-<text x="640" y="86" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="400" fill="#94a3b8" text-anchor="middle">Pure HTML5 · Zero backend or build step · Desktop &amp; Mobile responsive</text>
+<text x="640" y="52" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="25" font-weight="800" fill="#f8fafc" text-anchor="middle">Periodic Table PRO v1.3.0 — Single-File 4-Layer Architecture</text>
+<text x="640" y="86" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="400" fill="#94a3b8" text-anchor="middle">Offline single HTML · 118 Elements · 3,281 Isotopes · 962 Equations · 342 Terms · 124 Common Names</text>
 <rect x="30" y="114" width="286" height="414" rx="18" fill="#162033" stroke="#3b82f6" stroke-width="1.8"/>
 <rect x="44" y="128" width="258" height="44" rx="12" fill="#1e3a8a"/>
 <text x="173.0" y="156" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="800" fill="#f8fafc" text-anchor="middle">1. Embedded Data</text>
@@ -10,8 +10,8 @@
 <text x="50" y="254" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• 3,281 Isotopes</text>
 <text x="50" y="296" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• 962 Chem Equations</text>
 <text x="50" y="338" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• 342 Glossary Terms</text>
-<text x="50" y="380" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• 15 Reference Tables</text>
-<text x="50" y="422" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• 42 Ion Test Protocols</text>
+<text x="50" y="380" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• 124 Common Names</text>
+<text x="50" y="422" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• 15 Reference Tables</text>
 <rect x="44" y="476" width="258" height="38" rx="12" fill="#0f172a"/>
 <text x="173.0" y="501" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700" fill="#3b82f6" text-anchor="middle">100% Offline JSON</text>
 <line x1="319" y1="320" x2="335" y2="320" stroke="#60a5fa" stroke-width="3"/>
@@ -48,7 +48,7 @@
 <text x="983" y="212" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• 2× HiDPI PNG Card</text>
 <text x="983" y="254" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• Auto-Append Notes</text>
 <text x="983" y="296" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• Safe LocalStorage</text>
-<text x="983" y="338" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• Saves Preferences</text>
+<text x="983" y="338" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• Saves Compare/Inputs</text>
 <text x="983" y="380" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• Zero Telemetry</text>
 <text x="983" y="422" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• GitHub Pages Ready</text>
 <rect x="977" y="476" width="258" height="38" rx="12" fill="#0f172a"/>
