@@ -18,13 +18,22 @@
   <text x="90" y="46" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="800" fill="#f8fafc" text-anchor="start">Periodic Table</text>
   <rect x="234" y="30" width="48" height="22" rx="11" fill="#3b2f16" stroke="#d97706"/>
   <text x="258" y="46" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="700" fill="#fbbf24" text-anchor="middle">PRO</text>
-  <text x="90" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#94a3b8" text-anchor="start">v1.3.0</text>
+  <text x="90" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#94a3b8" text-anchor="start">v1.4.0</text>
   <rect x="439.0" y="26" width="462" height="44" rx="22" fill="#0f172a" stroke="#1e293b"/><rect x="447.0" y="30" width="84" height="36" rx="18" fill="#2563eb"/><text x="489.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Table</text><text x="575.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="500" fill="#94a3b8" text-anchor="middle">Search</text><text x="657.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="500" fill="#94a3b8" text-anchor="middle">List</text><text x="752.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="500" fill="#94a3b8" text-anchor="middle">Ref Tables</text><text x="851.0" y="53.5" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="500" fill="#94a3b8" text-anchor="middle">Tools</text>
   <circle cx="1180" cy="48" r="18" fill="#1e293b" stroke="#334155"/>
   <circle cx="1180" cy="48" r="7.5" fill="#fbbf24"/>
   <circle cx="1183.5" cy="45.8" r="6.2" fill="#1e293b"/>
   <circle cx="1224" cy="48" r="18" fill="#1e293b" stroke="#334155"/>
-  <circle cx="1224" cy="48" r="5.5" fill="none" stroke="#cbd5e1" stroke-width="2.2"/>
+  <rect x="1222.2" y="37.2" width="3.6" height="4.4" rx="1.1" fill="#cbd5e1" transform="rotate(0 1224 48)"/>
+  <rect x="1222.2" y="37.2" width="3.6" height="4.4" rx="1.1" fill="#cbd5e1" transform="rotate(45 1224 48)"/>
+  <rect x="1222.2" y="37.2" width="3.6" height="4.4" rx="1.1" fill="#cbd5e1" transform="rotate(90 1224 48)"/>
+  <rect x="1222.2" y="37.2" width="3.6" height="4.4" rx="1.1" fill="#cbd5e1" transform="rotate(135 1224 48)"/>
+  <rect x="1222.2" y="37.2" width="3.6" height="4.4" rx="1.1" fill="#cbd5e1" transform="rotate(180 1224 48)"/>
+  <rect x="1222.2" y="37.2" width="3.6" height="4.4" rx="1.1" fill="#cbd5e1" transform="rotate(225 1224 48)"/>
+  <rect x="1222.2" y="37.2" width="3.6" height="4.4" rx="1.1" fill="#cbd5e1" transform="rotate(270 1224 48)"/>
+  <rect x="1222.2" y="37.2" width="3.6" height="4.4" rx="1.1" fill="#cbd5e1" transform="rotate(315 1224 48)"/>
+  <circle cx="1224" cy="48" r="6.8" fill="#cbd5e1"/>
+  <circle cx="1224" cy="48" r="3.2" fill="#1e293b"/>
 </g>
 <rect x="24" y="96" width="1232" height="58" rx="18" fill="#162033" stroke="#283548" stroke-width="1.2"/>
 <rect x="40" y="107" width="144" height="36" rx="18" fill="#2563eb"/>

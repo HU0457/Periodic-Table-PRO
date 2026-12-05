@@ -6,6 +6,28 @@ All notable changes to **Periodic Table PRO** are documented here. Starting from
 
 ---
 
+## [v1.4.0] - 2026-12-05
+
+### ✨ Added
+- **Titration Curve Precision, Scaling & Manual Tracker**: Scaled the Titration SVG canvas and all internal axis/annotation labels dynamically with the 5-level global font scale; enlarged parameter and KPI card headings with unified value typography; added a **manual volume input** to position the live tracker point; upgraded equivalence-point and curve tracker volumes to **2-decimal precision** and displayed explicit Half-Equivalence volume & pH labels directly on the chart.
+- **1-Decimal Textbook Atomic Mass Mode & Clear History**: Added a **1-decimal** precision option in Settings that automatically applies standard textbook rounded atomic masses for 40 key elements (e.g., H=1, C=12, O=16, Cl=35.5, Fe=56, Cu=64, Rb=85.5, Ag=108; rounded integers for others) across the Periodic Table cells, Lists, and all calculators (with STP gas molar volume set to `22.4 L/mol`); added a one-click **Clear** button to Molar Mass recent history and dynamic **Favorite / Unfavorite** button state syncing.
+- **6-Solvent Solubility Table (Glycerol & Pyridine) with Solution Temperature**:
+  - Expanded the Solubility Table from 4 to **6 solvents** (Water, Ethanol, Methanol, Acetone, **Glycerol**, and **Pyridine**) with an explicit solution-temperature and solvent-property banner (20 °C for Water; 18–25 °C for anhydrous organic solvents, noting NaCl at 25 °C and NaI at 20 °C).
+  - Integrated audited 14×19 Glycerol and Pyridine matrices showing measured `g/100 g` solubilities alongside threshold-colored qualitative classes (`Soluble >10`, `Moderately Soluble 1–10`, `Slightly Soluble 0.1–1`, `Insoluble <0.1`, `Hydrolyzes`, `Reacts`), with factual chemical corrections (H₂O miscible in pyridine, HNO₃ acid-base reaction in pyridine) and anomaly notes (CaSO₄, CuSO₄, AgCl).
+- **Upgraded Temperature Controls (Manual Entry, 0 °C / 100 °C Presets & Deferred Refresh)**:
+  - Upgraded Periodic Table and Search temperature pills into editable numeric inputs supporting direct manual entry in `K`, `°C`, or `°F`.
+  - Added **`0 °C` (273.15 K)** and **`100 °C` (373.15 K)** preset buttons with strict 1:1 numerical parity between preset labels and displayed values across all three scales.
+  - Moved the emphasized Search temperature pill immediately before the slider and deferred DOM refreshes until slider release (`onchange`) for smooth, lag-free dragging.
+
+### ⚡ Performance & Size
+- **Low-End Device Smoothness & Bundle Size Optimization**: Added CSS `content-visibility: auto` to large scrollable card lists/grids, `contain: layout style` to the 118 periodic table cells, and 110ms input debouncing on heavy text filters; losslessly removed unused legacy data, key-packed element/reaction tables with startup hydration, and minified CSS/comments (~67 KB smaller HTML with 100% identical text, features, and animations).
+
+### 🎨 Documentation & Visual Assets
+- **GitHub Math Formula Fixes**: Standardized inline and display LaTeX math formatting across both `README.md` and `README.en.md` for reliable GitHub rendering.
+- **12 SVG Illustrations Upgraded**: Replaced the top-right Settings circle with a crisp vector gear icon across all UI mockups and enlarged card typography in `00-architecture.svg` (verified zero-overlap).
+
+---
+
 ## [v1.3.0] - 2026-12-04
 
 ### Added

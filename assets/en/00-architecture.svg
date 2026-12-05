@@ -1,56 +1,55 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="1280" height="560">
-<rect width="1280" height="560" rx="22" fill="#0b1120"/>
-<text x="640" y="52" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="25" font-weight="800" fill="#f8fafc" text-anchor="middle">Periodic Table PRO v1.3.0 — Single-File 4-Layer Architecture</text>
-<text x="640" y="86" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15.5" font-weight="400" fill="#94a3b8" text-anchor="middle">Offline single HTML · 118 Elements · 3,281 Isotopes · 962 Equations · 342 Terms · 124 Common Names</text>
-<rect x="30" y="114" width="286" height="414" rx="18" fill="#162033" stroke="#3b82f6" stroke-width="1.8"/>
-<rect x="44" y="128" width="258" height="44" rx="12" fill="#1e3a8a"/>
-<text x="173.0" y="156" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="800" fill="#f8fafc" text-anchor="middle">1. Embedded Data</text>
-<text x="50" y="212" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• 118 Elements (3 Lang)</text>
-<text x="50" y="254" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• 3,281 Isotopes</text>
-<text x="50" y="296" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• 962 Chem Equations</text>
-<text x="50" y="338" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• 342 Glossary Terms</text>
-<text x="50" y="380" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• 124 Common Names</text>
-<text x="50" y="422" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• 15 Reference Tables</text>
-<rect x="44" y="476" width="258" height="38" rx="12" fill="#0f172a"/>
-<text x="173.0" y="501" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700" fill="#3b82f6" text-anchor="middle">100% Offline JSON</text>
-<line x1="319" y1="320" x2="335" y2="320" stroke="#60a5fa" stroke-width="3"/>
-<polygon points="335,313 343,320 335,327" fill="#60a5fa"/>
-<rect x="341" y="114" width="286" height="414" rx="18" fill="#162033" stroke="#10b981" stroke-width="1.8"/>
-<rect x="355" y="128" width="258" height="44" rx="12" fill="#065f46"/>
-<text x="484.0" y="156" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="800" fill="#f8fafc" text-anchor="middle">2. Chemistry Engine</text>
-<text x="361" y="212" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• Formula &amp; Hydrates</text>
-<text x="361" y="254" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• Titration &amp; dpH/dV</text>
-<text x="361" y="296" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• Ideal Gas PV=nRT</text>
-<text x="361" y="338" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• Half-Life Decay</text>
-<text x="361" y="380" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• 226 Stoichiometry</text>
-<text x="361" y="422" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• 0–6000K Phase Solver</text>
-<rect x="355" y="476" width="258" height="38" rx="12" fill="#0f172a"/>
-<text x="484.0" y="501" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700" fill="#10b981" text-anchor="middle">Pure Vanilla ES2020</text>
-<line x1="630" y1="320" x2="646" y2="320" stroke="#60a5fa" stroke-width="3"/>
-<polygon points="646,313 654,320 646,327" fill="#60a5fa"/>
-<rect x="652" y="114" width="286" height="414" rx="18" fill="#162033" stroke="#8b5cf6" stroke-width="1.8"/>
-<rect x="666" y="128" width="258" height="44" rx="12" fill="#4c1d95"/>
-<text x="795.0" y="156" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="800" fill="#f8fafc" text-anchor="middle">3. MD3 UI &amp; Motion</text>
-<text x="672" y="212" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• Expressive Springs</text>
-<text x="672" y="254" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• WAAPI FLIP Reflow</text>
-<text x="672" y="296" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• Light &amp; Dark Themes</text>
-<text x="672" y="338" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• 5-Level Font Scale</text>
-<text x="672" y="380" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• MD3 Pill Scrollbars</text>
-<text x="672" y="422" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• Touch + Mouse SVG</text>
-<rect x="666" y="476" width="258" height="38" rx="12" fill="#0f172a"/>
-<text x="795.0" y="501" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700" fill="#8b5cf6" text-anchor="middle">Responsive 390px–4K</text>
-<line x1="941" y1="320" x2="957" y2="320" stroke="#60a5fa" stroke-width="3"/>
-<polygon points="957,313 965,320 957,327" fill="#60a5fa"/>
-<rect x="963" y="114" width="286" height="414" rx="18" fill="#162033" stroke="#f59e0b" stroke-width="1.8"/>
-<rect x="977" y="128" width="258" height="44" rx="12" fill="#78350f"/>
-<text x="1106.0" y="156" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="800" fill="#f8fafc" text-anchor="middle">4. Export &amp; Local</text>
-<text x="983" y="212" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• 2× HiDPI PNG Card</text>
-<text x="983" y="254" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• Auto-Append Notes</text>
-<text x="983" y="296" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• Safe LocalStorage</text>
-<text x="983" y="338" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• Saves Compare/Inputs</text>
-<text x="983" y="380" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• Zero Telemetry</text>
-<text x="983" y="422" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" font-weight="500" fill="#e2e8f0" text-anchor="start">• GitHub Pages Ready</text>
-<rect x="977" y="476" width="258" height="38" rx="12" fill="#0f172a"/>
-<text x="1106.0" y="501" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" font-weight="700" fill="#f59e0b" text-anchor="middle">Single index.html</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 620" width="1280" height="620">
+<rect width="1280" height="620" rx="22" fill="#0b1120"/>
+<text x="640" y="54" font-size="28" font-weight="800" fill="#f8fafc" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">Periodic Table PRO v1.4.0 — Single-File 4-Layer Architecture</text>
+<text x="640" y="90" font-size="15.5" font-weight="500" fill="#94a3b8" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">Offline single HTML · 118 Elements · 3,281 Isotopes · 962 Equations · 6-Solvent Solubility · 342 Terms · 124 Names</text>
+<rect x="20" y="116" width="277" height="476" rx="18" fill="#162033" stroke="#3b82f6" stroke-width="2"/>
+<rect x="32" y="130" width="253" height="50" rx="12" fill="#1e3a8a"/>
+<text x="158.5" y="162" font-size="19.5" font-weight="800" fill="#f8fafc" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">1. Embedded Data</text>
+<text x="36" y="224" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• 118 Elements (3 Lang)</text>
+<text x="36" y="273" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• 3,281 Isotopes</text>
+<text x="36" y="322" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• 962 Chem Equations</text>
+<text x="36" y="371" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• 6-Solvent Solubility</text>
+<text x="36" y="420" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• 342 Glossary Terms</text>
+<text x="36" y="469" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• 124 Common Names</text>
+<rect x="32" y="532" width="253" height="44" rx="12" fill="#0f172a"/>
+<text x="158.5" y="560" font-size="17" font-weight="700" fill="#3b82f6" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">100% Offline JSON</text>
+<line x1="304" y1="354" x2="322" y2="354" stroke="#38bdf8" stroke-width="6" stroke-linecap="round"/>
+<polygon points="320,341 335,354 320,367" fill="#38bdf8"/>
+<rect x="341" y="116" width="277" height="476" rx="18" fill="#162033" stroke="#10b981" stroke-width="2"/>
+<rect x="353" y="130" width="253" height="50" rx="12" fill="#065f46"/>
+<text x="479.5" y="162" font-size="19.5" font-weight="800" fill="#f8fafc" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">2. Chemistry Engine</text>
+<text x="357" y="224" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• Formula &amp; Hydrates</text>
+<text x="357" y="273" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• Titration &amp; dpH/dV</text>
+<text x="357" y="322" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• Ideal Gas PV=nRT</text>
+<text x="357" y="371" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• Half-Life Decay</text>
+<text x="357" y="420" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• 226 Stoichiometry</text>
+<text x="357" y="469" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• 0–6000K Phase Solver</text>
+<rect x="353" y="532" width="253" height="44" rx="12" fill="#0f172a"/>
+<text x="479.5" y="560" font-size="17" font-weight="700" fill="#10b981" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">Pure Vanilla ES2020</text>
+<line x1="625" y1="354" x2="643" y2="354" stroke="#38bdf8" stroke-width="6" stroke-linecap="round"/>
+<polygon points="641,341 656,354 641,367" fill="#38bdf8"/>
+<rect x="662" y="116" width="277" height="476" rx="18" fill="#162033" stroke="#8b5cf6" stroke-width="2"/>
+<rect x="674" y="130" width="253" height="50" rx="12" fill="#4c1d95"/>
+<text x="800.5" y="162" font-size="19.5" font-weight="800" fill="#f8fafc" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">3. MD3 UI &amp; Motion</text>
+<text x="678" y="224" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• Expressive Springs</text>
+<text x="678" y="273" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• WAAPI FLIP Reflow</text>
+<text x="678" y="322" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• Light &amp; Dark Themes</text>
+<text x="678" y="371" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• 5-Level Font Scale</text>
+<text x="678" y="420" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• MD3 Pill Scrollbars</text>
+<text x="678" y="469" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• Touch + Mouse SVG</text>
+<rect x="674" y="532" width="253" height="44" rx="12" fill="#0f172a"/>
+<text x="800.5" y="560" font-size="17" font-weight="700" fill="#8b5cf6" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">Responsive 390px–4K</text>
+<line x1="946" y1="354" x2="964" y2="354" stroke="#38bdf8" stroke-width="6" stroke-linecap="round"/>
+<polygon points="962,341 977,354 962,367" fill="#38bdf8"/>
+<rect x="983" y="116" width="277" height="476" rx="18" fill="#162033" stroke="#f59e0b" stroke-width="2"/>
+<rect x="995" y="130" width="253" height="50" rx="12" fill="#78350f"/>
+<text x="1121.5" y="162" font-size="19.5" font-weight="800" fill="#f8fafc" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">4. Export &amp; Local</text>
+<text x="999" y="224" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• 2× HiDPI PNG Card</text>
+<text x="999" y="273" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• Auto-Append Notes</text>
+<text x="999" y="322" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• Safe LocalStorage</text>
+<text x="999" y="371" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• Saves Compare/Inputs</text>
+<text x="999" y="420" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• Zero Telemetry</text>
+<text x="999" y="469" font-size="17.5" font-weight="600" fill="#e2e8f0" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">• GitHub Pages Ready</text>
+<rect x="995" y="532" width="253" height="44" rx="12" fill="#0f172a"/>
+<text x="1121.5" y="560" font-size="17" font-weight="700" fill="#f59e0b" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Segoe UI, Helvetica Neue, Arial, sans-serif">Single index.html</text>
 </svg>
