@@ -6,6 +6,26 @@ All notable changes to **Periodic Table PRO** are documented here. Starting from
 
 ---
 
+## [v1.5.0] - 2026-12-06
+
+### ✨ Added
+- **Diprotic & Triprotic Weak Base Titration Systems**:
+  - Expanded the Acid-Base Titration Simulator to **7 systems** by adding exact 54-iteration charge-balance solvers and species distributions for Diprotic Weak Bases (`Na₂CO₃` preset) and Triprotic Weak Bases (`Na₃PO₄` preset).
+  - Synchronized all titration readouts (pH, pOH, volume, KPI cards, SVG labels, tooltip, and milestone table) to the global Calculator Decimal precision setting (`1–4` decimals).
+  - Upgraded multi-equivalence milestone tables and KPI jump summaries to display every jump (`EP₁`, `EP₂`, `EP₃`) with proper italicized/subscripted `V_eq1`, `V_eq2`, `V_eq3` and `pK_a` / `pK_b` notation.
+
+### 🐛 Fixed
+- **Lanthanide/Actinide Category Filter Highlight Fix & Element Card Readability**: Fixed the `57–71` Lanthanide and `89–103` Actinide placeholder cells and row labels staying bright when filtering other families (e.g., Alkali Metals); enlarged all 5 Element Detail Card section headings and their body values for improved legibility.
+- **Ionic & Chemical Equations Full Audit**:
+  - Completed and corrected 23 truncated equations and conditions (including `3Cl₂ + 6KOH`, `4NH₃ + 3O₂`, `n(AlCl₃):n(NaOH) = 3:10`, `NaHSO₄ + Ba(OH)₂`, bleaching powder reactions, and C/P₄ thermochemical equations).
+  - Eliminated 252 redundant `[Al] Al`-style duplicate element-symbol condition labels across ionic equations.
+
+### ⚡ Performance & Size
+- **MD3 Reference Table Styling & Expressive Spring Polish**: Upgraded Tables 3, 4, and 6–13 to Material Design 3 tonal surface-container hierarchy, semantic pill badges, and subscript headers while keeping Tables 1, 2, 5, 14, and 15 unchanged (with a soft MD3 warm-stone neutral badge for Table 1's solution temperature, 100% opaque sticky table headers with seamless edge-to-edge header fills across the scrollbar gutter and vertical thumbs starting strictly below the header row, fixed `E°` italic spacing in Table 4, and unified emerald-green styling for items 1–17 in Table 3); refined `--md-spring-spatial-fast` overshoot for smoother, more natural transitions.
+- **Scroll Containment & Lossless Data Packing**: Added `overscroll-behavior: contain` on modals and scrollable lists; losslessly packed the 3,281-isotope table and interned repeated equation type strings with startup hydration, reducing single-file HTML size by another **64 KB** (~773 KB total) with 100% identical content and animations.
+
+---
+
 ## [v1.4.0] - 2026-12-05
 
 ### ✨ Added
@@ -65,18 +85,18 @@ All notable changes to **Periodic Table PRO** are documented here. Starting from
   - Audited and corrected stoichiometric, charge-balance, and formula typos across the entire equation database.
   - Split generic redox labels into **Oxidation (`氧化反应`)** and **Reduction (`还原反应`)** based on the primary reactant's left-to-right oxidation state change, and standardized `△` conditions to `△（加热）`.
   - Enlarged equation typography (`text-lg sm:text-xl`) in Table 15.
-- **Upgraded Titration Plot Display (Same Color Palette)**: Added clean plot frame, solid $dpH/dV$ derivative curve, inline equivalence point readout, full-height vertical amber tracker line with auto-clamped floating tooltip pill, and bottom horizontal legend.
+- **Upgraded Titration Plot Display (Same Color Palette)**: Added clean plot frame, solid `dpH/dV` derivative curve, inline equivalence point readout, full-height vertical amber tracker line with auto-clamped floating tooltip pill, and bottom horizontal legend.
 
 ---
 
 ## [v1.0.0] - 2026-11-30
 
 ### Added
-- **Table 15 Complete 938-Equation Database**: Full coverage of inorganic, organic, ionic, galvanic/electrolytic electrode, and thermochemical ($\Delta H$) equations with category filtering, instant search, and factual errata corrections.
+- **Table 15 Complete 938-Equation Database**: Full coverage of inorganic, organic, ionic, galvanic/electrolytic electrode, and thermochemical (`ΔH`) equations with category filtering, instant search, and factual errata corrections.
 - **17 Distinct Reaction-Type Semantic Badge Colors**: Unique, non-repeating Light & Dark mode color palettes for all 17 reaction categories.
 - **Trilingual Support (`zh` / `zh-TW` / `en`)**: Added Traditional Chinese with standard Traditional Chinese element names, unified under Settings; polished English Search UI and Title Case glossary entries.
 - **5-Level Global Text Scaling**: Full XS–XL typography adaptation across desktop, reference table sidebars, and mobile viewports.
-- **Interactive Acid-Base Titration Curve Simulator**: 5 systems (including triprotic $	ext{H}_3	ext{PO}_4$), 8 presets, $dpH/dV$ derivative peak, auto-matched indicator band with manual override, amber tracking dot distinct from emerald equivalence point, and full desktop mouse + mobile touch scrubbing.
+- **Interactive Acid-Base Titration Curve Simulator**: 5 systems (including triprotic H₃PO₄), 8 presets, `dpH/dV` derivative peak, auto-matched indicator band with manual override, amber tracking dot distinct from emerald equivalence point, and full desktop mouse + mobile touch scrubbing.
 - **Per-Indicator pH Scrubbing**: Table 2 supports independent pH dragging per indicator alongside the fixed-width global pH slider.
 - **2× HiDPI PNG Element Card Export (with Notes)**: Replaces legacy export and automatically appends saved personal notes into the exported image.
 - **Bespoke Material Design 3 Rounded-Rectangle Vector Icon**: Adaptive Light/Dark backgrounds and refined Sun/Moon theme toggle icons.

@@ -4,7 +4,7 @@
  <p><strong>Single-file, zero-dependency, Material Design 3 interactive periodic table &amp; computational chemistry suite</strong></p>
 
  <p>
- <img src="https://img.shields.io/badge/Version-v1.4.0-2563eb?style=flat-square" alt="Version v1.4.0" />
+ <img src="https://img.shields.io/badge/Version-v1.5.0-2563eb?style=flat-square" alt="Version v1.5.0" />
  <img src="https://img.shields.io/badge/Design-Material%20Design%203-7c3aed?style=flat-square" alt="Material Design 3" />
  <img src="https://img.shields.io/badge/Elements-118-059669?style=flat-square" alt="118 Elements" />
  <img src="https://img.shields.io/badge/Isotopes-3%2C281-0891b2?style=flat-square" alt="3,281 Isotopes" />
@@ -35,17 +35,17 @@
 ## Part I: Quick Start (Simple Guide)
 
 ### What Is Periodic Table PRO?
-**Periodic Table PRO (`v1.4.0`)** is a complete chemistry toolbox packed into **one standalone `index.html` file**. No installation, no build pipeline, and no backend server—simply double-click `index.html` in any modern desktop or mobile browser.
+**Periodic Table PRO (`v1.5.0`)** is a complete chemistry toolbox packed into **one standalone `index.html` file**. No installation, no build pipeline, and no backend server—simply double-click `index.html` in any modern desktop or mobile browser.
 
 ### 3-Step Quick Start
-1. **Unzip** `periodic-table-pro-v1.4.0.zip`.
+1. **Unzip** `periodic-table-pro-v1.5.0.zip`.
 2. **Open `index.html`** in Chrome, Edge, Safari, or Firefox.
 3. **Host Online (Optional)**: Push all files to your GitHub repository's `main` branch and enable **Settings → Pages** (root folder).
 
 ### Highlights at a Glance
 - **Periodic Table**: 118 elements with live `0 K – 6,000 K` phase transitions, rotating Bohr electron shells, visible emission spectra, persistent notes, and 2× HiDPI PNG card export (including your notes).
 - **Search & Ranking List**: Multi-criteria filtering plus a sortable 118-element property ranking list across 8 physical metrics.
-- **15 Reference Tables**: Solubility (4 solvents), draggable pH indicators (global + per-bar), standard electrode potentials, 42 ion tests, and **962 audited chemical/ionic/electrode/thermochemical equations** with 17 distinct reaction-type badges.
+- **15 Reference Tables**: Solubility (6 solvents: Water, Ethanol, Methanol, Acetone, Glycerol, Pyridine), draggable pH indicators (global + per-bar), standard electrode potentials, 42 ion tests, and **962 audited chemical/ionic/electrode/thermochemical equations** with 17 distinct reaction-type badges.
 - **Calculators & 6 Pro Tools**: **7 quantitative chemistry calculators** (including mouse & touch titration curve simulation), **Element Comparison** (remembers last pair), **3,281 Isotopes**, **342 Categorized Glossary Terms**, **124 Chemical Common Names**, and **Element Notes Hub**.
 
 ---
@@ -127,7 +127,7 @@ Viewport-locked desktop split layout (zero global scroll, independent M3 scrolli
  <img src="./assets/en/05-calculators.svg" alt="Module 5: 7 Chemistry Calculators and 6 Pro Tool Modules" width="100%" />
 </p>
 
-1. **🧮 7 Practical Calculators**: Molar Mass (nested brackets, hydrates, extended keypad with `Mn, Ba, Au, Zn, Pb, 0, 1`, last-input memory), Concentration & Dilution (c₁V₁ = c₂V₂), Ideal Gas Law (PV = nRT), Mole Converter, Radioactive Half-Life Decay (labeled SVG plot), **Acid-Base Titration Curve Simulator** (5 systems incl. H₃PO₄ , 8 presets, exact charge-balance bisection, dpH/dV derivative peak, EP & Half-EP markers, amber tracker with floating tooltip, auto-matched indicator band, mouse + mobile touch scrubbing), and Chemical Reactions & Stoichiometry (226 balanced reactions).
+1. **🧮 7 Practical Calculators**: Molar Mass (nested brackets, hydrates, extended keypad with `Mn, Ba, Au, Zn, Pb, 0, 1`, last-input memory), Concentration & Dilution (c₁V₁ = c₂V₂), Ideal Gas Law (PV = nRT), Mole Converter, Radioactive Half-Life Decay (labeled SVG plot), **Acid-Base Titration Curve Simulator** (7 systems incl. H₃PO₄ , 10 presets, exact charge-balance bisection, dpH/dV derivative peak, EP & Half-EP markers, amber tracker with floating tooltip, auto-matched indicator band, mouse + mobile touch scrubbing), and Chemical Reactions & Stoichiometry (226 balanced reactions).
 2. **⚖️ Element Comparison**: Side-by-side comparison across 15 metrics; remembers the last 2 selected elements via `localStorage` (`pt_cmp_a`, `pt_cmp_b`).
 3. **☢️ Isotope Library (3,281 Nuclides)**: Covers Z = 1 to Z = 118 with isotopic mass, natural abundance, half-life, and decay modes.
 4. **📖 Chemistry Glossary (342 Terms · 6 Categories)**: Color-coded across Matter & Composition, Structure & Notation, Reaction Types, Fundamental Concepts, Lab & Apparatus, and Chemistry Branches with continuous-typing search, favorites, and random picker.
@@ -139,7 +139,7 @@ Viewport-locked desktop split layout (zero global scroll, independent M3 scrolli
 ## Part III: Algorithms & Frontend Engineering
 
 - **Formula & Hydrate Parser (`parseFormula`)**: Splits hydrate tokens on `·`/`•` and evaluates arbitrarily nested `()`/`[]` stoichiometries via an explicit stack.
-- **Exact Acid-Base Titration Solver (`solveTitration`)**: 50-iteration bisection over pH ∈ [0, 14] solving the full proton/charge-balance equation without weak-acid approximations, paired with central-difference differentiation and ±0.1% jump-range computation:
+- **Exact Acid-Base Titration Solver (`solveTitration`)**: 54-iteration bisection over pH ∈ [0, 14] solving the full proton/charge-balance equation without weak-acid approximations, paired with central-difference differentiation and ±0.1% jump-range computation:
 
 $$
 \frac{\mathrm{d}\text{pH}}{\mathrm{d}V} \approx \frac{\text{pH}(V + \Delta V) - \text{pH}(V - \Delta V)}{2\Delta V}
